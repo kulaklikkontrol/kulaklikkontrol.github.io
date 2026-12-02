@@ -3,14 +3,15 @@ AirPods-style switching for your Sony WH-1000XM5
 
 Developer: Rüzgar Kurt
 Website: https://kulaklikkontrol.github.io/
-Free beta: https://testflight.apple.com/join/e7S1TqA1
+Mac App Store (free, version 1.6): https://apps.apple.com/app/id6833635897?mt=12
+Experimental beta: https://testflight.apple.com/join/e7S1TqA1
 Full demo: https://youtu.be/uqtUES3l6HQ
 15-second switching demo: https://kulaklikkontrol.github.io/assets/before-after.mp4
 Press kit: https://kulaklikkontrol.github.io/press/
 Setup guide (WH-1000XM5 on Mac): https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/
 Contact: ruzgarnos@gmail.com
 Requires: macOS 14 or later
-Price: Free in beta and in the planned App Store release
+Price: Free on the Mac App Store and in TestFlight
 Source: Closed source
 
 SHORT DESCRIPTION
@@ -27,7 +28,7 @@ HARDWARE TESTING
 Only WH-1000XM5 has been tested on real hardware. WH-1000XM4, WH-1000XM6, WF-1000XM4/XM5/XM6, LinkBuds S/Fit/Open, WH-CH720N and ULT WEAR are implemented from the protocol but still need real hardware testing. Settings vary by model. Please do not describe these other models as hardware-verified.
 
 FEEDBACK
-Include your headphone model, firmware if known, Mac model and macOS version. Tell us whether it connects, which settings work and what fails. TestFlight's Send Beta Feedback, the website's model report links and the contact email are available.
+Include your headphone model, firmware if known, Mac model and macOS version. Tell us whether it connects, which settings work and what fails. Include the app version/build and a single example of what failed. If needed, share a masked report privately from Settings → Diagnostics → Copy report. TestFlight's Send Beta Feedback and the published support links are available.
 
 ASSETS
 Three original WH-1000XM5 screenshots and three product images are included. The 15-second switching MP4/GIF uses an illustrated Bluetooth workflow and a screenshot of the app. The original screenshot tour and share cards are also included.
