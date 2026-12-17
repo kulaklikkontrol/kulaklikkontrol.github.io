@@ -47,8 +47,7 @@
 </script>
 <link rel="icon" href="/icon.png">
 <link rel="stylesheet" href="/style.css?v=t403">
-<style id="hero-v2-css">.hero-v2 .kicker{margin:6px auto 4px;text-align:center;font-size:14px;font-weight:600;color:var(--muted)}.hero-v2 h1{font-size:clamp(32px,6vw,52px);line-height:1.08;letter-spacing:-.02em;margin:6px auto 12px;max-width:760px}.hero-v2 .lede{font-size:clamp(18px,2.4vw,21px);max-width:640px;margin:0 auto}.btn-xl{font-size:21px;padding:17px 38px;border-radius:999px;font-weight:700;box-shadow:0 10px 30px -10px var(--accent)}.cta-note{margin-top:12px}.steps3{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:26px 0 10px;text-align:left}.steps3 li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 50px;position:relative;font-size:15px;line-height:1.45}.steps3 li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px/26px -apple-system,sans-serif;text-align:center}.steps3 li>b:first-child{display:block;font-size:16px;margin-bottom:2px}.hero-v2 .phone-hint{font-size:14px;line-height:1.5;color:var(--muted);margin:6px auto 22px;max-width:680px}.f100-v2{margin:28px 0;padding:24px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(135deg,#2fd17114,transparent 60%),var(--card)}.f100-v2 h2{margin:0 0 6px;font-size:24px;border:0;padding:0}.f100-v2 .f100-bar{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin:14px 0 6px}.f100-v2 .f100-bar i{display:block;height:100%;background:linear-gradient(90deg,#2fd171,#0a84ff);border-radius:999px}.f100-v2 .f100-num{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;font-size:14px;color:var(--muted)}.f100-v2 .f100-num b{font-size:20px;color:var(--fg)}@media(max-width:720px){.steps3{grid-template-columns:1fr}.btn-xl{display:block;width:100%}}</style>
-<style>.hero-v2 .beta-details{margin:14px auto 24px;max-width:680px}.beta-details summary{cursor:pointer;color:var(--accent);padding:10px 2px}.hero-v2 .btn-xl{box-sizing:border-box}.beta-details[open] summary{margin-bottom:6px}</style>
+<link rel="stylesheet" href="/assets/unslop-en.css?v=1">
 </head>
 <body>
 <header class="top">
@@ -66,9 +65,13 @@
 
 <main class="wrap">
 <div class="hero hero-v2">
-    <img class="icon" src="../icon.png" alt="">
+  <div class="hero-head">
+   <div class="hero-title">
+    <img class="icon" src="../icon.png" alt="" width="64" height="64">
     <p class="kicker"><span class="en">Sony WH-1000XM5 · macOS 14+ · free</span></p>
     <h1><span class="en">Bring your Sony XM5 audio back to your Mac in one click.</span></h1>
+   </div>
+   <div class="hero-side">
     <p class="lede"><span class="en">Switch from iPhone to Mac from the menu bar, without opening Bluetooth settings. Noise cancellation, ambient sound and EQ are there too.</span></p>
     <div class="cta" id="download">
       <a class="btn btn-xl" href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-hero"><span class="en">Get it free on the Mac App Store</span></a>
@@ -78,7 +81,7 @@
       <summary><span class="en">Testing an experimental model? Join TestFlight</span></summary>
       <span id="xm5-switch-test"></span><span id="tester"></span><span id="join"></span><span id="join-en"></span><span id="try"></span>
       <div class="cta">
-      <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="hero"><span class="en">Join the beta, free →</span></a>
+      <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="hero"><span class="en">Join the beta, free →</span></a>
       <p class="small muted cta-note"><span class="en">No account, no tracking. Not affiliated with Sony. Earlier hardware testing covered only the WH-1000XM5.</span></p>
     </div>
     <ol class="steps3" aria-label="3 steps">
@@ -86,8 +89,10 @@
       <li><b><span class="en">Accept</span></b><span class="en">Tap the button above, then click <b>Accept</b>.</span></li>
       <li><b><span class="en">Click Install</span></b><span class="en">Open TestFlight on your Mac and click <b>Install</b>. Accepting alone doesn’t install the app.</span></li>
     </ol>
-    <p class="phone-hint">📱 <span class="en">On your phone? Accept there, then open TestFlight on your Mac (same Apple ID) and click <b>Install</b>, or <a href="mailto:?subject=Install%20Headphone%20Control%20on%20my%20Mac&body=Open%20this%20on%20your%20Mac%3A%20https://testflight.apple.com/join/e7S1TqA1">email yourself the link</a>.</span></p>
+    <p class="phone-hint"><svg class="i" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span class="en">On your phone? Accept there, then open TestFlight on your Mac (same Apple ID) and click <b>Install</b>, or <a href="mailto:?subject=Install%20Headphone%20Control%20on%20my%20Mac&body=Open%20this%20on%20your%20Mac%3A%20https://testflight.apple.com/join/e7S1TqA1">email yourself the link</a>.</span></p>
     </details>
+   </div>
+  </div>
     <figure class="product-tour autoswitch-demo" id="autoswitch-demo">
       <video autoplay muted loop playsinline preload="metadata" poster="../assets/hero-autoswitch-en-poster.jpg" width="1600" height="900" style="aspect-ratio:16/9" aria-label="Illustrative animation: a video starts on the Mac while the phone plays music, and the headphones move to the Mac without a click" aria-describedby="autoswitch-caption">
         <source src="../assets/hero-autoswitch-en.mp4" type="video/mp4">
@@ -97,13 +102,13 @@
   </div>
   <section class="f100 f100-v2" id="founding-100" aria-labelledby="f100-title">
     <span id="founding-100-en"></span>
-    <h2 id="f100-title">🏅 <span class="en">Founding 100</span></h2>
+    <h2 id="f100-title"><span class="en">Founding 100</span></h2>
 
     <p class="small"><span class="en">Founding 100 is our community hardware testing program. Tell us what works on your headphones. Participants can opt in to the thank-you list.</span></p>
     <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="f100"><span class="en">Join the Founding 100 →</span></a>
   </section>
 
-  <section>
+  <section class="features">
     <div class="grid">
       <div class="card">
         <h3><span class="en">Noise control</span></h3>
@@ -131,7 +136,7 @@
     </figure>
   </section>
 
-  <section id="models">
+  <section id="models" class="split">
     <h2><span class="en">Model status</span></h2>
     
     <p class="en muted"><b>Only WH-1000XM5 tested</b> (Verified). Every other model is Experimental: not verified on real hardware and awaiting hardware testing. In 1.5, Bluetooth headphones get an experimental sound-handoff option, the Sony list has 17 models, and for unverified models the app shows only the controls the headphones answer to. 1.5 (14) added experimental brand adapters for Bose, HUAWEI FreeBuds Pro 5, Technics EAH-AZ100, JBL LIVE 770NC and older Galaxy Buds; all are off by default. Its Nothing adapter is removed in 1.7 (in Apple’s review). If you own one, installing the beta and telling us what happened helps a lot, even if it's just “it didn't connect”.</p>
@@ -162,15 +167,15 @@
         <li><b><span class="en">General Bluetooth layer (sound handoff, auto-switch, battery when reported)</span></b><span class="badge"><span class="en">Experimental</span></span><a href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20General%20Bluetooth%20layer&amp;body=Model%3A%20General%20Bluetooth%20layer%0APaste%20the%20Hardware%20self-test%20or%20Report%20my%20device%20text%20here%3A%0A%0AMac%20and%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0ADid%20it%20connect%3F%20%28yes%2Fno%29%3A%0AWhich%20controls%20answered%3A%0AWhat%20didn%27t%20respond%3A%0A"><span class="en">Report your result</span></a></li>
       </ul>
       
-      <p class="small muted en" style="margin:12px 0 0">Prefer GitHub? <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">Open a model report</a> · <a href="/guides/sony-wh-1000xm4-xm5-xm6-mac/#tester-checklist">2-minute XM4/XM6 hardware test checklist</a>.</p>
-      <!-- T386 brands --><div class="card en" id="brand-pages-en" style="margin-top:16px"><h3>Brand pages: what can you see on a Mac?</h3><p class="small muted">One page per brand: what is missing on a Mac today, what the adapter tries and how to switch it on. Only the WH-1000XM5 has been tested on real hardware; non-Sony brand adapters are experimental and are off by default in the Mac App Store release.</p><ul style="margin:8px 0 0;padding-left:18px;line-height:1.7"><li><a href="/en/brands/sony/"><strong>Sony</strong></a> — WH-1000XM5 verified · 16 models experimental</li><li><a href="/en/brands/bose/"><strong>Bose</strong></a> — Battery, mode, EQ, source · experimental</li><li><a href="/en/brands/nothing-cmf/"><strong>Nothing / CMF</strong></a> — Mac control not supported · adapter removed in 1.7</li><li><a href="/en/brands/huawei-freebuds/"><strong>Huawei FreeBuds</strong></a> — FreeBuds Pro 5 · read-only, experimental</li><li><a href="/en/brands/technics/"><strong>Technics</strong></a> — EAH-AZ100 · battery, mode, multipoint</li><li><a href="/en/brands/jbl/"><strong>JBL</strong></a> — LIVE 770NC · listens for noise mode</li><li><a href="/en/brands/samsung-galaxy-buds/"><strong>Samsung Galaxy Buds</strong></a> — Older Buds · battery, experimental</li><li><a href="/en/brands/sennheiser/"><strong>Sennheiser</strong></a> — MOMENTUM 4 · battery, ANC, bass · read-only in 1.5</li><li><a href="/en/brands/google-fast-pair/"><strong>Google Pixel Buds / Fast Pair</strong></a> — Pixel Buds / Fast Pair · battery, model, ANC · read-only</li></ul><p class="small muted" style="margin:10px 0 0"><a href="/en/brands/">Browse brand guides</a> · <a href="/en/verify/">Verification dashboard</a> · <a href="/tr/markalar/">Türkçe</a></p></div><!-- /T386 brands -->
-      <div class="cta" style="margin-top:16px">
-        <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1"><span class="en">Join the free beta</span></a>
+      <p class="small muted en models-note">Prefer GitHub? <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">Open a model report</a> · <a href="/guides/sony-wh-1000xm4-xm5-xm6-mac/#tester-checklist">2-minute XM4/XM6 hardware test checklist</a>.</p>
+      <!-- T386 brands --><div class="card en" id="brand-pages-en"><h3>Brand pages: what can you see on a Mac?</h3><p class="small muted">One page per brand: what is missing on a Mac today, what the adapter tries and how to switch it on. Only the WH-1000XM5 has been tested on real hardware; non-Sony brand adapters are experimental and are off by default in the Mac App Store release.</p><ul class="brand-list"><li><a href="/en/brands/sony/"><strong>Sony</strong></a> — WH-1000XM5 verified · 16 models experimental</li><li><a href="/en/brands/bose/"><strong>Bose</strong></a> — Battery, mode, EQ, source · experimental</li><li><a href="/en/brands/nothing-cmf/"><strong>Nothing / CMF</strong></a> — Mac control not supported · adapter removed in 1.7</li><li><a href="/en/brands/huawei-freebuds/"><strong>Huawei FreeBuds</strong></a> — FreeBuds Pro 5 · read-only, experimental</li><li><a href="/en/brands/technics/"><strong>Technics</strong></a> — EAH-AZ100 · battery, mode, multipoint</li><li><a href="/en/brands/jbl/"><strong>JBL</strong></a> — LIVE 770NC · listens for noise mode</li><li><a href="/en/brands/samsung-galaxy-buds/"><strong>Samsung Galaxy Buds</strong></a> — Older Buds · battery, experimental</li><li><a href="/en/brands/sennheiser/"><strong>Sennheiser</strong></a> — MOMENTUM 4 · battery, ANC, bass · read-only in 1.5</li><li><a href="/en/brands/google-fast-pair/"><strong>Google Pixel Buds / Fast Pair</strong></a> — Pixel Buds / Fast Pair · battery, model, ANC · read-only</li></ul><p class="small muted brand-more"><a href="/en/brands/">Browse brand guides</a> · <a href="/en/verify/">Verification dashboard</a> · <a href="/tr/markalar/">Türkçe</a></p></div><!-- /T386 brands -->
+      <div class="cta models-cta">
+        <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1"><span class="en">Join the free beta</span></a>
       </div>
     </div>
   </section>
 
-  <section id="how">
+  <section id="how" class="split">
     <h2><span class="en">How it works</span></h2>
     <div class="card">
       
@@ -178,7 +183,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="split qa">
     <h2><span class="en">Control your Sony WH-1000XM5 from a Mac</span></h2>
     
     <div class="card en">
@@ -191,7 +196,7 @@
     </div>
   </section>
 
-  <section id="destek">
+  <section id="destek" class="split">
     <h2><span class="en">Support</span></h2>
     <div class="card">
       
@@ -202,7 +207,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="split faq">
     <h2><span class="en">Frequently asked questions</span></h2>
 
     <div class="card">
@@ -270,9 +275,9 @@
   </section>
 
   <section id="join-bottom">
-    <div class="card" style="text-align:center">
+    <div class="card join-card">
       <h2><span class="en">Try it free on your Mac</span></h2>
-      <p class="muted en" style="max-width:600px;margin:0 auto 8px">Free · closed source · macOS 14+. Two ways: 1.6 on the Mac App Store, or the free TestFlight beta, which gets new builds first.</p>
+      <p class="muted en join-lede">Free · closed source · macOS 14+. Two ways: 1.6 on the Mac App Store, or the free TestFlight beta, which gets new builds first.</p>
       <!-- T303 MAS badge -->
       <div class="store-choice">
         <div class="store-opt">
@@ -281,13 +286,13 @@
           <p>Sony ANC/EQ, 17 Sony models and experimental brand adapters (off by default).</p>
         </div>
         <div class="store-opt">
-          <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="bottom-tf">Join the free beta</a>
+          <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="bottom-tf">Join the free beta</a>
           <p>Free beta on TestFlight (1.5 (14) today). Install Apple’s TestFlight app, then click Accept and Install.</p>
         </div>
       </div>
       <p class="small muted store-tested">Only the WH-1000XM5 has been tested on real hardware. Other models are experimental.</p>
       <!-- /T303 MAS badge -->
-      <a class="btn ghost" href="https://youtu.be/uqtUES3l6HQ"><span class="en">Watch 88s demo</span></a>
+      <a class="demo-link" href="https://youtu.be/uqtUES3l6HQ"><span class="en">Watch 88s demo</span></a>
     </div>
   </section>
 </main>
