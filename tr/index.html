@@ -33,8 +33,7 @@
 </script>
 <link rel="icon" href="/icon.png">
 <link rel="stylesheet" href="/style.css?v=t403">
-<style id="hero-v2-css">.hero-v2 .kicker{margin:6px auto 4px;text-align:center;font-size:14px;font-weight:600;color:var(--muted)}.hero-v2 h1{font-size:clamp(32px,6vw,52px);line-height:1.08;letter-spacing:-.02em;margin:6px auto 12px;max-width:760px}.hero-v2 .lede{font-size:clamp(18px,2.4vw,21px);max-width:640px;margin:0 auto}.btn-xl{font-size:21px;padding:17px 38px;border-radius:999px;font-weight:700;box-shadow:0 10px 30px -10px var(--accent)}.cta-note{margin-top:12px}.steps3{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:26px 0 10px;text-align:left}.steps3 li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 50px;position:relative;font-size:15px;line-height:1.45}.steps3 li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px/26px -apple-system,sans-serif;text-align:center}.steps3 li>b:first-child{display:block;font-size:16px;margin-bottom:2px}.hero-v2 .phone-hint{font-size:14px;line-height:1.5;color:var(--muted);margin:6px auto 22px;max-width:680px}.f100-v2{margin:28px 0;padding:24px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(135deg,#2fd17114,transparent 60%),var(--card)}.f100-v2 h2{margin:0 0 6px;font-size:24px;border:0;padding:0}.f100-v2 .f100-bar{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin:14px 0 6px}.f100-v2 .f100-bar i{display:block;height:100%;background:linear-gradient(90deg,#2fd171,#0a84ff);border-radius:999px}.f100-v2 .f100-num{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;font-size:14px;color:var(--muted)}.f100-v2 .f100-num b{font-size:20px;color:var(--fg)}@media(max-width:720px){.steps3{grid-template-columns:1fr}.btn-xl{display:block;width:100%}}</style>
-<style>.hero-v2 .beta-details{margin:14px auto 24px;max-width:680px}.beta-details summary{cursor:pointer;color:var(--accent);padding:10px 2px}.hero-v2 .btn-xl{box-sizing:border-box}.beta-details[open] summary{margin-bottom:6px}</style>
+<link rel="stylesheet" href="/assets/unslop-en.css?v=2">
 </head>
 <body>
 <header class="top">
@@ -52,9 +51,13 @@
 
 <main class="wrap">
 <div class="hero hero-v2">
-    <img class="icon" src="../icon.png" alt="">
+  <div class="hero-head">
+   <div class="hero-title">
+    <img class="icon" src="../icon.png" alt="" width="64" height="64">
     <p class="kicker"><span class="tr">Sony WH-1000XM5 · macOS 14+ · ücretsiz</span></p>
     <h1><span class="tr">Sony XM5’in sesini tek tıkla Mac’e al.</span></h1>
+   </div>
+   <div class="hero-side">
     <p class="lede"><span class="tr">iPhone’dan Mac’e geçerken Bluetooth ayarlarını açma. Menü çubuğundan “Sesi Mac’e al”a bas; gürültü engelleme, ortam sesi ve EQ da aynı menüde.</span></p>
     <div class="cta" id="download">
       <a class="btn btn-xl" href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-hero"><span class="tr">Mac App Store’dan ücretsiz indir</span></a>
@@ -64,7 +67,7 @@
       <summary><span class="tr">Deneysel modelleri mi test edeceksin? TestFlight’a katıl</span></summary>
       <span id="xm5-switch-test"></span><span id="tester"></span><span id="join"></span><span id="join-en"></span><span id="try"></span>
       <div class="cta">
-      <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="hero"><span class="tr">Beta’ya katıl, ücretsiz →</span></a>
+      <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="hero"><span class="tr">Beta’ya katıl, ücretsiz →</span></a>
       <p class="small muted cta-note"><span class="tr">Hesap yok, takip yok. Sony’den bağımsız. Önceki donanım testleri yalnız WH-1000XM5’i kapsıyordu.</span></p>
     </div>
     <ol class="steps3" aria-label="3 adım">
@@ -72,8 +75,10 @@
       <li><b><span class="tr">Kabul et</span></b><span class="tr">Yukarıdaki butona bas, açılan sayfada <b>Kabul Et</b>’e tıkla.</span></li>
       <li><b><span class="tr">Yükle’ye bas</span></b><span class="tr">Mac’te TestFlight’ı aç, Kulaklık Kontrol’de <b>Yükle</b>. Sadece kabul etmek uygulamayı kurmaz.</span></li>
     </ol>
-    <p class="phone-hint">📱 <span class="tr">Telefondan mı bakıyorsun? Kabul et, sonra aynı Apple kimliğiyle Mac’te TestFlight’ı açıp <b>Yükle</b>’ye bas, ya da <a href="mailto:?subject=Kulakl%C4%B1k%20Kontrol%20Mac%27e%20kur&body=Bunu%20Mac%27inde%20a%C3%A7%3A%20https://testflight.apple.com/join/e7S1TqA1">bağlantıyı kendine mail at</a>.</span></p>
+    <p class="phone-hint"><svg class="i" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span class="tr">Telefondan mı bakıyorsun? Kabul et, sonra aynı Apple kimliğiyle Mac’te TestFlight’ı açıp <b>Yükle</b>’ye bas, ya da <a href="mailto:?subject=Kulakl%C4%B1k%20Kontrol%20Mac%27e%20kur&body=Bunu%20Mac%27inde%20a%C3%A7%3A%20https://testflight.apple.com/join/e7S1TqA1">bağlantıyı kendine mail at</a>.</span></p>
     </details>
+   </div>
+  </div>
     <figure class="product-tour autoswitch-demo" id="autoswitch-demo">
       <video autoplay muted loop playsinline preload="metadata" poster="../assets/hero-autoswitch-tr-poster.jpg" width="1600" height="900" style="aspect-ratio:16/9" aria-label="Temsili animasyon: telefonda müzik çalarken Mac’te video başlar, kulaklık tıklamadan Mac’e geçer" aria-describedby="autoswitch-caption">
         <source src="../assets/hero-autoswitch-tr.mp4" type="video/mp4">
@@ -83,13 +88,13 @@
   </div>
   <section class="f100 f100-v2" id="founding-100" aria-labelledby="f100-title">
     <span id="founding-100-en"></span>
-    <h2 id="f100-title">🏅 <span class="tr">Kurucu 100</span></h2>
+    <h2 id="f100-title"><span class="tr">Kurucu 100</span></h2>
 
     <p class="small"><span class="tr">Kurucu 100, kulaklıkları gerçek donanımda deneyip neyin çalıştığını bildiren topluluk programımız. Katılımcılar isterlerse teşekkür listesinde yer alır.</span></p>
     <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="f100"><span class="tr">Kurucu 100’e katıl →</span></a>
   </section>
 
-  <section>
+  <section class="features">
     <div class="grid">
       <div class="card">
         <h3><span class="tr">Gürültü kontrolü</span></h3>
@@ -117,7 +122,7 @@
     </figure>
   </section>
 
-  <section id="models">
+  <section id="models" class="split">
     <h2><span class="tr">Model durumu</span></h2>
     <p class="tr muted"><b>Yalnız WH-1000XM5 test edildi</b> (Doğrulandı). Diğer tüm modeller Deneysel: gerçek cihazda doğrulanmadı ve donanım testi bekliyor. 1.5 sürümünde Bluetooth kulaklıklar için deneysel ses geçişi eklendi, Sony listesi 17 modele çıktı ve doğrulanmamış modellerde uygulama yalnız kulaklığın yanıt verdiği kontrolleri gösterir. 1.5 (14) Bose, HUAWEI FreeBuds Pro 5, Technics EAH-AZ100, JBL LIVE 770NC ve eski Galaxy Buds için deneysel marka adaptörleri ekledi; hepsi varsayılan kapalıdır. Nothing adaptörü 1.7’de (Apple incelemesinde) kaldırılıyor. Bu modellerden birine sahipseniz betayı kurup sonucu bildirmeniz çok işe yarar; “bağlanmadı” bile.</p>
     
@@ -147,16 +152,16 @@
         <li><b><span class="tr">Samsung Galaxy Buds / Buds+ / Buds Live / Buds Pro (deneysel adaptör, yalnız pil)</span></b><span class="badge"><span class="tr">Deneysel</span></span><a href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20Samsung%20Galaxy%20Buds%20%28experimental%20adapter%29&amp;body=Model%3A%20Samsung%20Galaxy%20Buds%20%28experimental%20adapter%29%0APaste%20the%20Hardware%20self-test%20or%20Report%20my%20device%20text%20here%3A%0A%0AMac%20and%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0ADid%20it%20connect%3F%20%28yes%2Fno%29%3A%0AWhich%20controls%20answered%3A%0AWhat%20didn%27t%20respond%3A%0A"><span class="tr">Sonucu bildir</span></a></li>
         <li><b><span class="tr">Genel Bluetooth katmanı (ses geçişi, otomatik geçiş, kulaklık bildirirse pil)</span></b><span class="badge"><span class="tr">Deneysel</span></span><a href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20General%20Bluetooth%20layer&amp;body=Model%3A%20General%20Bluetooth%20layer%0APaste%20the%20Hardware%20self-test%20or%20Report%20my%20device%20text%20here%3A%0A%0AMac%20and%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0ADid%20it%20connect%3F%20%28yes%2Fno%29%3A%0AWhich%20controls%20answered%3A%0AWhat%20didn%27t%20respond%3A%0A"><span class="tr">Sonucu bildir</span></a></li>
       </ul>
-      <p class="small muted tr" style="margin:12px 0 0">GitHub'ı tercih ederseniz: <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">model raporu açın</a> · <a href="/guides/sony-wh-1000xm4-xm5-xm6-mac/#tester-checklist">XM4/XM6 2 dakikalık test adımları (İngilizce)</a>.</p>
+      <p class="small muted tr models-note">GitHub'ı tercih ederseniz: <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">model raporu açın</a> · <a href="/guides/sony-wh-1000xm4-xm5-xm6-mac/#tester-checklist">XM4/XM6 2 dakikalık test adımları (İngilizce)</a>.</p>
       
-      <!-- T386 brands --><div class="card tr" id="brand-pages-tr" style="margin-top:16px"><h3>Marka sayfaları: Mac’te neyi görebilirsin?</h3><p class="small muted">Her marka için ayrı sayfa: Mac’te bugün eksik olan, adaptörün ne denediği ve nasıl açılacağı. Yalnız WH-1000XM5 gerçek donanımda test edildi; Sony dışı marka adaptörleri deneysel ve Mac App Store sürümünde varsayılan olarak kapalıdır.</p><ul style="margin:8px 0 0;padding-left:18px;line-height:1.7"><li><a href="/tr/markalar/sony/"><strong>Sony</strong></a> — WH-1000XM5 doğrulandı · 16 model deneysel</li><li><a href="/tr/markalar/bose/"><strong>Bose</strong></a> — Pil, mod, EQ, kaynak · deneysel</li><li><a href="/tr/markalar/nothing-cmf/"><strong>Nothing / CMF</strong></a> — Mac’ten kontrol desteklenmiyor · adaptör 1.7’de kaldırıldı</li><li><a href="/tr/markalar/huawei-freebuds/"><strong>Huawei FreeBuds</strong></a> — FreeBuds Pro 5 · salt okunur, deneysel</li><li><a href="/tr/markalar/technics/"><strong>Technics</strong></a> — EAH-AZ100 · pil, mod, çoklu bağlantı</li><li><a href="/tr/markalar/jbl/"><strong>JBL</strong></a> — LIVE 770NC · gürültü modunu dinler</li><li><a href="/tr/markalar/samsung-galaxy-buds/"><strong>Samsung Galaxy Buds</strong></a> — Eski kuşak Buds · pil, deneysel</li><li><a href="/tr/markalar/sennheiser/"><strong>Sennheiser</strong></a> — MOMENTUM 4 · pil, ANC, bas · 1.5’te salt okunur</li><li><a href="/tr/markalar/google-fast-pair/"><strong>Google Pixel Buds / Fast Pair</strong></a> — Pixel Buds / Fast Pair · pil, model, ANC · salt okunur</li></ul><p class="small muted" style="margin:10px 0 0"><a href="/tr/markalar/">Marka rehberlerine göz at</a> · <a href="/tr/dogrulama/">Doğrulama panosu</a> · <a href="/en/brands/">English</a></p></div><!-- /T386 brands -->
-      <div class="cta" style="margin-top:16px">
-        <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1"><span class="tr">Ücretsiz betaya katıl</span></a>
+      <!-- T386 brands --><div class="card tr" id="brand-pages-tr"><h3>Marka sayfaları: Mac’te neyi görebilirsin?</h3><p class="small muted">Her marka için ayrı sayfa: Mac’te bugün eksik olan, adaptörün ne denediği ve nasıl açılacağı. Yalnız WH-1000XM5 gerçek donanımda test edildi; Sony dışı marka adaptörleri deneysel ve Mac App Store sürümünde varsayılan olarak kapalıdır.</p><ul class="brand-list"><li><a href="/tr/markalar/sony/"><strong>Sony</strong></a> — WH-1000XM5 doğrulandı · 16 model deneysel</li><li><a href="/tr/markalar/bose/"><strong>Bose</strong></a> — Pil, mod, EQ, kaynak · deneysel</li><li><a href="/tr/markalar/nothing-cmf/"><strong>Nothing / CMF</strong></a> — Mac’ten kontrol desteklenmiyor · adaptör 1.7’de kaldırıldı</li><li><a href="/tr/markalar/huawei-freebuds/"><strong>Huawei FreeBuds</strong></a> — FreeBuds Pro 5 · salt okunur, deneysel</li><li><a href="/tr/markalar/technics/"><strong>Technics</strong></a> — EAH-AZ100 · pil, mod, çoklu bağlantı</li><li><a href="/tr/markalar/jbl/"><strong>JBL</strong></a> — LIVE 770NC · gürültü modunu dinler</li><li><a href="/tr/markalar/samsung-galaxy-buds/"><strong>Samsung Galaxy Buds</strong></a> — Eski kuşak Buds · pil, deneysel</li><li><a href="/tr/markalar/sennheiser/"><strong>Sennheiser</strong></a> — MOMENTUM 4 · pil, ANC, bas · 1.5’te salt okunur</li><li><a href="/tr/markalar/google-fast-pair/"><strong>Google Pixel Buds / Fast Pair</strong></a> — Pixel Buds / Fast Pair · pil, model, ANC · salt okunur</li></ul><p class="small muted brand-more"><a href="/tr/markalar/">Marka rehberlerine göz at</a> · <a href="/tr/dogrulama/">Doğrulama panosu</a> · <a href="/en/brands/">English</a></p></div><!-- /T386 brands -->
+      <div class="cta models-cta">
+        <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1"><span class="tr">Ücretsiz betaya katıl</span></a>
       </div>
     </div>
   </section>
 
-  <section id="how">
+  <section id="how" class="split">
     <h2><span class="tr">Nasıl çalışır</span></h2>
     <div class="card">
       <p class="tr">Sony kulaklıklar ayarlarını Bluetooth üzerinden bir RFCOMM kanalında, küçük bir çerçeveli protokolle (başlangıç/bitiş baytı, sağlama toplamı, her mesaja onay) kabul eder. Uygulama bu kanalı IOBluetooth ile açar ve kulaklıkla doğrudan konuşur. Sony hesabı gerekmez, internete çıkmaz, sandbox içinde çalışır, analiz/izleme yok. Swift ve SwiftUI ile yazıldı.</p>
@@ -164,7 +169,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="split qa">
     <h2><span class="tr">Sony WH-1000XM5'i Mac'ten kontrol etmek</span></h2>
     <div class="card tr">
       <h3>Sony'nin uygulaması Mac'te var mı?</h3>
@@ -177,7 +182,7 @@
     
   </section>
 
-  <section id="destek">
+  <section id="destek" class="split">
     <h2><span class="tr">Destek</span></h2>
     <div class="card">
       <p class="tr">Bir sorun mu yaşıyorsunuz ya da öneriniz mi var? Bize yazın; genellikle 1–2 iş günü içinde yanıtlıyoruz.</p>
@@ -188,7 +193,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="split faq">
     <h2><span class="tr">Sık sorulan sorular</span></h2>
 
     <div class="card">
@@ -256,9 +261,9 @@
   </section>
 
   <section id="join-bottom">
-    <div class="card" style="text-align:center">
+    <div class="card join-card">
       <h2><span class="tr">Mac'inizde ücretsiz deneyin</span></h2>
-      <p class="muted tr" style="max-width:600px;margin:0 auto 8px">Ücretsiz · kapalı kaynak · macOS 14+. İki yol var: Mac App Store’daki 1.6 veya deneysel testler için TestFlight.</p>
+      <p class="muted tr join-lede">Ücretsiz · kapalı kaynak · macOS 14+. İki yol var: Mac App Store’daki 1.6 veya deneysel testler için TestFlight.</p>
       <!-- T303 MAS badge -->
       <div class="store-choice">
         <div class="store-opt">
@@ -267,13 +272,13 @@
           <p>Sony ANC/EQ, 17 Sony modeli ve varsayılan kapalı deneysel marka adaptörleri.</p>
         </div>
         <div class="store-opt">
-          <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="bottom-tf">Ücretsiz betaya katıl</a>
+          <a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1" data-cta="bottom-tf">Ücretsiz betaya katıl</a>
           <p>TestFlight’ta ücretsiz beta (şu an 1.5 (14)). Apple TestFlight uygulamasını kurun, ardından “Kabul Et” ve “Yükle”.</p>
         </div>
       </div>
       <p class="small muted store-tested">Yalnız WH-1000XM5 gerçek cihazda test edildi. Diğer modeller deneysel.</p>
       <!-- /T303 MAS badge -->
-      <a class="btn ghost" href="https://youtu.be/uqtUES3l6HQ"><span class="tr">88 sn demo</span></a>
+      <a class="demo-link" href="https://youtu.be/uqtUES3l6HQ"><span class="tr">88 sn demo</span></a>
     </div>
   </section>
 </main>

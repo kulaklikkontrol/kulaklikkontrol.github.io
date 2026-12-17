@@ -1,0 +1,160 @@
+/* Headphone Control, localized homepages (/de/ /es/ /fr/ /ja/).
+   Same direction as /assets/unslop-en.css: quiet macOS-native chrome, no gradients or glows,
+   one accent action per block, a status dot instead of tinted pills.
+   :root prefixes beat the inline <style> blocks that load later in <body>. */
+
+:root {
+  --line: color-mix(in srgb, var(--fg) 11%, transparent);
+  --raised: color-mix(in srgb, var(--fg) 5%, var(--card));
+  --dot-ok: #1f9d55;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --dot-ok: #4cc38a; --raised: color-mix(in srgb, var(--fg) 7%, var(--card)); }
+}
+
+body { line-height: 1.55; }
+a { transition: color .15s var(--ease); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px;
+}
+
+/* Beta ribbon: a neutral system bar, not a gradient banner */
+:root .beta-ribbon {
+  background: var(--card); color: var(--fg); border-bottom: 1px solid var(--line);
+  font: 400 14px/20px -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; padding: 10px 24px;
+}
+:root .beta-ribbon strong { font-weight: 600; }
+:root .beta-ribbon .muted-r { opacity: 1; color: var(--muted); font-weight: 400; }
+:root .beta-ribbon a {
+  display: inline-flex; align-items: center; height: 28px; margin-left: 12px; padding: 0 12px;
+  background: none; color: var(--accent); border: 1px solid var(--line); border-radius: 8px; font-weight: 500;
+  transition: background-color .15s var(--ease);
+}
+:root .beta-ribbon a:hover { background: var(--raised); color: var(--accent); text-decoration: none; }
+
+/* Header: brand, language codes in mono */
+header.top img { width: 24px; height: 24px; border-radius: 6px; }
+.guide-brand { font-weight: 600; }
+.xm5-guide header.top nav { gap: 4px; }
+.xm5-guide header.top nav a {
+  padding: 2px 8px; border-radius: 6px; color: var(--muted);
+  font: 500 12px/16px var(--mono); text-decoration: none;
+}
+.xm5-guide header.top nav a:hover { color: var(--fg); }
+.seo-page header.top nav a[aria-current] { color: var(--fg); background: color-mix(in srgb, var(--fg) 10%, transparent); text-decoration: none; }
+
+/* Buttons: one control radius, no pills */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 44px; margin: 0; padding: 0 20px; border-radius: 10px; border: 1px solid transparent;
+  font-size: 15px; line-height: 20px; font-weight: 500; box-shadow: none;
+  transition: background-color .15s var(--ease), color .15s var(--ease), transform .12s var(--ease);
+}
+.btn:hover { opacity: 1; }
+.btn:not(.ghost):not(.secondary):hover { background: color-mix(in srgb, var(--button-bg) 88%, var(--fg)); }
+.xm5-guide .btn.secondary { background: var(--card); color: var(--fg); border-color: var(--line); }
+.xm5-guide .btn.secondary:hover { background: var(--raised); }
+.btn:active { transform: scale(.98); }
+
+/* Intro */
+.guide-intro { padding: 96px 0 32px; }
+.guide-intro h1 { font-weight: 600; font-size: clamp(36px, 5vw, 52px); line-height: 1.06; letter-spacing: -.03em; margin: 0 0 24px; }
+.guide-intro p { font-size: 19px; line-height: 30px; margin: 0 0 32px; }
+.guide-scope { border-left: 2px solid var(--line); padding: 0 0 0 16px; }
+.guide-scope p { font-size: 14px; line-height: 22px; color: var(--muted); }
+.guide-scope strong { color: var(--fg); font-weight: 500; }
+
+/* TestFlight box: one calm card, steps as hairline rows */
+:root .jbx {
+  margin: 48px 0; padding: 32px; border: 1px solid var(--line); border-radius: 16px;
+  background: var(--card); font-size: 15px;
+}
+:root .jbx-head { gap: 16px 48px; }
+:root .jbx h2 { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.01em; }
+:root .jbx-sub { margin: 8px 0 0; font: 13px/20px var(--mono); }
+:root .jbx-btn {
+  display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px;
+  font-weight: 500; font-size: 15px; transition: background-color .15s var(--ease);
+}
+:root .jbx-btn:hover { filter: none; background: color-mix(in srgb, var(--button-bg) 88%, var(--fg)); }
+:root .jbx ol { display: block; margin: 24px 0 0; border-top: 1px solid var(--line); }
+:root .jbx li {
+  padding: 12px 0 12px 36px; background: none; border: 0; border-bottom: 1px solid var(--line);
+  border-radius: 0; color: var(--muted); line-height: 22px;
+}
+:root .jbx li b { color: var(--fg); font-weight: 500; }
+:root .jbx li::before {
+  left: 0; top: 12px; width: 22px; height: 22px; box-sizing: border-box;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card);
+  font: 500 12px/20px var(--mono); color: var(--muted);
+}
+:root .jbx-models { margin: 20px 0 0; line-height: 24px; }
+:root .jbx-models b { font-weight: 500; }
+:root .jbx-tag {
+  display: inline-flex; align-items: center; gap: 6px; padding: 0; margin: 0 12px 0 0;
+  background: none; border-radius: 0; font-weight: 500;
+}
+:root .jbx-tag::before {
+  content: ""; width: 8px; height: 8px; box-sizing: border-box; border: 1.5px solid currentColor; border-radius: 50%;
+}
+:root .jbx-ok { color: var(--verified-text); }
+:root .jbx-ok::before { background: var(--dot-ok); border-color: var(--dot-ok); }
+:root .jbx-user { color: var(--report-text); }
+:root .jbx-user::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+:root .jbx-try { color: var(--fg); }
+:root .jbx-try::before { display: none; }
+
+/* Sections */
+.xm5-guide section { margin: 96px 0; }
+.xm5-guide h2 { font-weight: 600; font-size: clamp(24px, 3vw, 28px); letter-spacing: -.02em; }
+.xm5-guide section > ul { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.xm5-guide section > ul > li { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.xm5-guide section > ul > li strong { display: block; font-weight: 500; }
+.setup-steps { list-style: none; counter-reset: st; padding: 0; gap: 0; border-top: 1px solid var(--line); margin-bottom: 32px; }
+.setup-steps li { counter-increment: st; position: relative; padding: 16px 0 16px 40px; border-bottom: 1px solid var(--line); color: var(--muted); }
+.setup-steps li::before {
+  content: counter(st); position: absolute; left: 0; top: 16px; width: 24px; height: 24px; box-sizing: border-box;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card);
+  font: 500 12px/22px var(--mono); color: var(--muted); text-align: center;
+}
+.seo-page .setup-steps li strong { color: var(--fg); font-weight: 500; }
+.seo-page .panel-proof { margin: 96px 0; gap: 64px; }
+.seo-page .panel-proof h2 { margin-top: 0; }
+.seo-page .option-table th { font-weight: 500; }
+.seo-page .option-table thead th { color: var(--muted); font: 500 12px/16px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.symptoms summary { font-weight: 500; list-style: none; display: flex; gap: 12px; align-items: baseline; }
+.symptoms summary::-webkit-details-marker { display: none; }
+.symptoms summary::before {
+  content: ""; flex: none; width: 6px; height: 6px; margin-bottom: 2px;
+  border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted);
+  transform: rotate(-45deg); transition: transform .15s var(--ease);
+}
+.symptoms details[open] summary::before { transform: rotate(45deg); }
+.symptoms p { color: var(--muted); }
+
+/* Closing call to action */
+.seo-page .guide-cta { margin-top: 96px; padding: 48px 32px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); text-align: center; }
+.seo-page .guide-cta h2 { margin: 0 0 24px; }
+.store-choice { gap: 16px 48px; }
+.store-opt .btn { margin: 14px 0; }
+.store-opt p { font-size: 13px; line-height: 20px; }
+.store-opt p b { font-weight: 500; }
+
+footer { margin-top: 96px; padding: 32px 0 48px; font-size: 13px; line-height: 20px; }
+footer a { color: var(--fg); }
+
+@media (max-width: 700px) {
+  .guide-intro { padding-top: 48px; }
+  .guide-intro h1 { font-size: 34px; line-height: 40px; }
+  :root .jbx { padding: 24px; margin: 32px 0; }
+  .xm5-guide section, .seo-page .panel-proof { margin: 64px 0; }
+  .seo-page .guide-cta { padding: 32px 20px; margin-top: 64px; }
+  :root .beta-ribbon a { margin: 8px 0 0; }
+  .guide-intro .btn, :root .jbx-btn { display: flex; width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { transition: none !important; }
+}
+.seo-page .panel-proof figcaption h2 { color: var(--fg); }
