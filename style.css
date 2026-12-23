@@ -24,9 +24,11 @@ header.top { position: sticky; top: 0; z-index: 5; backdrop-filter: saturate(180
   -webkit-backdrop-filter: saturate(180%) blur(16px); background: color-mix(in srgb, var(--bg) 78%, transparent);
   border-bottom: 1px solid var(--line); }
 header.top .wrap { display: flex; align-items: center; gap: 12px; height: 56px; }
-header.top img { width: 28px; height: 28px; border-radius: 7px; }
-header.top .name { font-weight: 650; }
-header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; align-items: center; }
+header.top .wrap > a { display: inline-flex; align-items: center; }
+header.top img { flex: none; width: 28px; height: 28px; border-radius: 7px; }
+header.top .name { color: var(--fg); font-weight: 650; white-space: nowrap; }
+[id^="v1-"] { scroll-margin-top: 100px; }
+header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; align-items: center; white-space: nowrap; }
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
 .lang button, .lang a { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px;
   padding: 3px 10px; cursor: pointer; text-decoration: none; }
@@ -38,7 +40,7 @@ header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; a
 .hero p { color: var(--muted); font-size: 20px; margin: 0 auto; max-width: 620px; }
 .cta { margin-top: 26px; }
 .cta p { font-size: 14px; margin-top: 12px; }
-.btn { display: inline-block; margin: 4px 5px; padding: 12px 24px; border-radius: 999px; background: var(--accent);
+.btn { display: inline-block; text-align: center; margin: 4px 5px; padding: 12px 24px; border-radius: 999px; background: var(--accent);
   color: #fff; font-weight: 600; border: 1px solid var(--accent); }
 .btn.ghost { background: transparent; color: var(--accent); }
 .btn:hover { text-decoration: none; opacity: .92; }
@@ -59,6 +61,7 @@ h3 { font-size: 18px; margin: 22px 0 6px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
 .card + .card { margin-top: 14px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.card .btn { margin-left: 0; margin-right: 8px; }
 .grid .card { margin: 0; }
 .grid h3 { margin-top: 0; }
 .muted { color: var(--muted); }
@@ -74,7 +77,7 @@ footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 24px 0 40
 .models li:last-child { border-bottom: 0; }
 .models b { min-width: 170px; font-weight: 600; }
 .models a { margin-left: auto; font-size: 15px; }
-.badge { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--muted); }
+.badge { display: inline-block; white-space: nowrap; font-size: 13px; line-height: 1.5; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--muted); }
 .badge.ok { background: #1f9d5526; color: var(--verified-text); }
 .badge.user { background: #2f6fd626; color: var(--report-text); }
 .status-pill.st-ok, .status-pill.st-beta { color: var(--fg); }
@@ -82,15 +85,33 @@ footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 24px 0 40
 /* language switching */
 [lang="en"] .tr, [lang="tr"] .en { display: none !important; }
 
+/* Headers with several links (home pages, release notes) take two rows on narrow screens:
+   icon, name and language switch on top, links below. The bar grows with its content. */
+@media (max-width: 720px) {
+  header.top.home-top .wrap { position: relative; flex-wrap: wrap; height: auto; gap: 0 10px; padding-block: 12px 6px; }
+  header.top.home-top .name { font-size: 16px; line-height: 26px; }
+  header.top.home-top nav { flex: 1 0 100%; flex-wrap: wrap; margin: 4px 0 0; gap: 0 clamp(11px, 2.8vw, 20px); font-size: 14px; line-height: 20px; }
+  header.top.home-top nav > a { padding: 7px 0; }
+  header.top.home-top .lang { position: absolute; top: 12px; right: 20px; }
+}
+/* The five-link menu does not fit the narrowest phones; the beta link is repeated right below in the intro. */
+@media (max-width: 400px) {
+  header.top.home-top nav > a[href="#beta"]:nth-last-child(n+6) { display: none; }
+}
 @media (max-width: 520px) {
-  header.top .name { display: none; }
-  header.top nav { gap: 14px; }
-  header.home-top .wrap { height: auto; min-height: 56px; padding-block: 8px; }
-  header.home-top nav { flex-wrap: wrap; justify-content: flex-end; gap: 4px 12px; line-height: 1.3; }
-  header.home-top nav > * { flex: none; }
+  header.top .wrap { gap: 10px; }
+  header.top img { width: 24px; height: 24px; border-radius: 6px; }
+  header.top .name { font-size: 15px; }
+  header.top nav { gap: 12px; font-size: 14px; }
   .hero { padding-top: 40px; }
   .models li { flex-wrap: wrap; gap: 6px 10px; }
   .models b { min-width: 0; width: 100%; }
+}
+@media (max-width: 385px) {
+  header.top .wrap { gap: 8px; }
+  header.top .name { font-size: 14px; }
+  header.top nav { gap: 8px; }
+  .lang button, .lang a { padding: 3px 8px; }
 }
 
 .xm5-switch-test {

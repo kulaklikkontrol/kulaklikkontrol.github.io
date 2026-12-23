@@ -66,11 +66,12 @@
     ".kkj-back{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;display:flex;align-items:flex-end;justify-content:center;padding:12px}" +
     "@media(min-width:700px){.kkj-back{align-items:center}}" +
     ".kkj{background:#fff;color:#1d1d1f;max-width:440px;width:100%;border-radius:20px;padding:22px 22px 16px;font:15px/1.45 -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.3)}" +
-    "@media(prefers-color-scheme:dark){.kkj{background:#1a1a1f;color:#f5f5f7}.kkj .kkj-sec{background:#2a2a31;color:#f5f5f7}}" +
     ".kkj h3{margin:0 0 6px;font-size:19px}.kkj p{margin:6px 0}.kkj ol{margin:8px 0 10px;padding-left:20px}.kkj li{margin:6px 0}" +
     ".kkj a{color:#0a66ff}.kkj button,.kkj .kkj-b{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;padding:12px 14px;border:0;border-radius:12px;font:600 15px system-ui,sans-serif;cursor:pointer;text-align:center;text-decoration:none}" +
     ".kkj .kkj-pri{background:#0a66ff;color:#fff}.kkj .kkj-sec{background:#f0f0f3;color:#1d1d1f}" +
-    ".kkj .kkj-x{background:none;color:inherit;opacity:.6;font-weight:400}.kkj .kkj-note{font-size:13px;opacity:.75}";
+    ".kkj .kkj-x{background:none;color:inherit;opacity:.6;font-weight:400}.kkj .kkj-note{font-size:13px;opacity:.75}" +
+    // Dark rules come last: they share specificity with the light ones above.
+    "@media(prefers-color-scheme:dark){.kkj{background:#1a1a1f;color:#f5f5f7}.kkj a{color:#73adff}.kkj .kkj-sec{background:#2a2a31;color:#f5f5f7}.kkj .kkj-pri{background:#73adff;color:#0d0d10}}";
 
   function sheet(html) {
     if (!document.getElementById("kkj-css")) {

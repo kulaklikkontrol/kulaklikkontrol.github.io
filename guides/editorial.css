@@ -9,10 +9,12 @@
 .seo-page dt { font-weight: 650; margin-top: 22px; }
 .seo-page dd { margin: 4px 0 18px; max-width: 65ch; }
 .seo-page li { margin-bottom: 12px; }
-.seo-page .setup-steps li strong { display: block; margin-bottom: 4px; }
+/* The opening words of a step are its title; later bold words stay in the sentence */
+.seo-page .setup-steps li > strong:first-child { display: block; margin-bottom: 4px; }
 .seo-page .panel-proof { display: grid; grid-template-columns: minmax(0,1fr) 300px; align-items: center; gap: 36px; margin: 40px 0; }
 .seo-page .panel-proof p { max-width: 34ch; }
 .seo-page .panel-proof img { width: 300px; height: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 16px; display: block; }
+.seo-page .panel-proof figcaption h2 { color: var(--fg); }
 .seo-page .proof-caption { font-size: 14px; color: var(--muted); }
 .seo-page .report-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 22px; }
 .seo-page .report-actions .btn { margin: 0; }

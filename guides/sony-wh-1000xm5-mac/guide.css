@@ -15,6 +15,7 @@
 .guide-intro { padding: 52px 0 26px; max-width: 760px; }
 .guide-intro h1 { font-size: clamp(32px, 4.7vw, 46px); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 20px; }
 .guide-intro p { font-size: 21px; line-height: 1.5; color: var(--muted); max-width: 620px; margin: 0 0 22px; }
+.guide-intro p.status-line, .guide-intro p.ma-date { font-size: 14px; }
 .guide-intro .btn { margin: 0; white-space: nowrap; }
 .guide-scope { border-left: 3px solid var(--guide-link); padding: 2px 0 2px 18px; max-width: 760px; }
 .guide-scope p { margin: 0; font-size: 15px; }
@@ -63,6 +64,15 @@
   .xm5-guide header.top nav { gap: 12px; font-size: 14px; }
   .xm5-guide header.top img { width: 24px; height: 24px; }
   .report-template { padding: 16px; font-size: 13px; }
+}
+/* Narrow phones: the name already links home, so the second home link gives way */
+@media (max-width: 385px) {
+  .xm5-guide:not(.seo-page) header.top nav > a[href$="?lang=en"], .xm5-guide:not(.seo-page) header.top nav > a[href$="?lang=tr"] { display: none; }
+}
+/* Beta box labels: readable on their tint. Beta ribbon: the button gets its own line on phones. */
+:root .jbx-tag { color: var(--fg); }
+@media (max-width: 640px) {
+  :root .beta-ribbon a { display: table; margin: 8px auto 0; }
 }
 @media print {
   .xm5-guide header.top, .guide-contents, .guide-intro .btn, .skip-link { display: none; }

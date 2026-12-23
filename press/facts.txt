@@ -3,7 +3,7 @@ AirPods-style switching for your Sony WH-1000XM5
 
 Developer: Rüzgar Kurt
 Website: https://kulaklikkontrol.github.io/
-Mac App Store (free, version 1.6): https://apps.apple.com/app/id6833635897?mt=12
+Mac App Store (free, version 1.7): https://apps.apple.com/app/id6833635897?mt=12
 Experimental beta: https://testflight.apple.com/join/e7S1TqA1
 Full demo: https://youtu.be/uqtUES3l6HQ
 15-second switching demo: https://kulaklikkontrol.github.io/assets/before-after.mp4

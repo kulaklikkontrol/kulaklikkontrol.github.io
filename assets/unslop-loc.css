@@ -151,8 +151,17 @@ footer a { color: var(--fg); }
   :root .jbx { padding: 24px; margin: 32px 0; }
   .xm5-guide section, .seo-page .panel-proof { margin: 64px 0; }
   .seo-page .guide-cta { padding: 32px 20px; margin-top: 64px; }
-  :root .beta-ribbon a { margin: 8px 0 0; }
+  :root .beta-ribbon a { margin: 8px 4px 0; }
   .guide-intro .btn, :root .jbx-btn { display: flex; width: 100%; justify-content: center; }
+}
+/* Six language codes have to fit beside the name on a phone */
+@media (max-width: 480px) {
+  .xm5-guide header.top .wrap { gap: 8px; }
+  .xm5-guide header.top nav { gap: 0; }
+  .xm5-guide header.top nav a { padding: 4px 5px; }
+}
+@media (max-width: 385px) {
+  .xm5-guide header.top nav a { padding: 4px 4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { transition: none !important; }
