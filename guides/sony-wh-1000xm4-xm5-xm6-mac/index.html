@@ -23,86 +23,27 @@
   <meta name="twitter:image" content="https://kulaklikkontrol.github.io/assets/xm4-xm5-xm6-guide-card.png">
   <meta name="twitter:image:alt" content="Sony XM4, XM5 and XM6 on Mac guide card with real WH-1000XM5 screenshots of noise canceling and ambient sound in Headphone Control.">
   <link rel="icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../style.css?v=t510">
-  <link rel="stylesheet" href="../sony-wh-1000xm5-mac/guide.css?v=t510">
-  <link rel="stylesheet" href="multi.css?v=20261116-b">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Sony WH-1000XM4, XM5 and XM6 on Mac: Multipoint, ANC and Connection Troubleshooting",
-    "description": "Practical Mac guide for Sony WH-1000XM4, WH-1000XM5 and WH-1000XM6 covering Bluetooth multipoint, control channel conflicts, call audio quality drops and real-hardware beta testing.",
-    "inLanguage": "en",
-    "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
-    "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm4-xm5-xm6-mac/",
-    "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm4-xm5-xm6-mac/",
-    "image": "https://kulaklikkontrol.github.io/assets/xm4-xm5-xm6-guide-card.png",
-    "publisher": {"@type": "Organization", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/"}
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Has Headphone Control been tested on WH-1000XM4 and WH-1000XM6?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Only the Sony WH-1000XM5 has been tested on real hardware so far. WH-1000XM4, WH-1000XM6, WF-1000XM4/XM5/XM6, LinkBuds, WH-CH720N and ULT WEAR are implemented from the Sony Bluetooth protocol and still need hardware reports from owners."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why does music play on Mac while Headphone Control cannot find my Sony headphones?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Mac audio playback and settings control use separate Bluetooth layers. Check System Settings -> Privacy & Security -> Bluetooth for Headphone Control, close Sony's headphone app on your phone so it does not hold the control channel, then click Scan again."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why do Sony WH-1000XM headphones sound flat or muffled on Mac during calls?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "When an app uses the headphone microphone, macOS switches Bluetooth to a lower-bandwidth call profile. Quit the call app or select the Mac's built-in microphone for input, then reselect the headphones in Sound Output."
-        }
-      }
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Sony WH-1000XM4, XM5 and XM6 on Mac: Multipoint, ANC and Connection Troubleshooting", "description": "Practical Mac guide for Sony WH-1000XM4, WH-1000XM5 and WH-1000XM6 covering Bluetooth multipoint, control channel conflicts, call audio quality drops and real-hardware beta testing.", "inLanguage": "en", "datePublished": "2026-11-16", "dateModified": "2026-12-23", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm4-xm5-xm6-mac/", "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm4-xm5-xm6-mac/", "image": "https://kulaklikkontrol.github.io/assets/xm4-xm5-xm6-guide-card.png", "publisher": {"@type": "Organization", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Has Headphone Control been tested on WH-1000XM4 and WH-1000XM6?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only the Sony WH-1000XM5 has been tested on real hardware so far. WH-1000XM4, WH-1000XM6, WF-1000XM4/XM5/XM6, LinkBuds, WH-CH720N and ULT WEAR are implemented from the Sony Bluetooth protocol and still need hardware reports from owners."}}, {"@type": "Question", "name": "Why does music play on Mac while Headphone Control cannot find my Sony headphones?", "acceptedAnswer": {"@type": "Answer", "text": "Mac audio playback and settings control use separate Bluetooth layers. Check System Settings → Privacy & Security → Bluetooth for Headphone Control, close Sony's headphone app on your phone so it does not hold the control channel, then click Scan again."}}, {"@type": "Question", "name": "Why do Sony WH-1000XM headphones sound flat or muffled on Mac during calls?", "acceptedAnswer": {"@type": "Answer", "text": "When an app uses the headphone microphone, macOS switches Bluetooth to a lower-bandwidth call profile. Quit the call app or select the Mac's built-in microphone for input, then reselect the headphones in Sound Output."}}]}</script>
+<link rel="stylesheet" href="/style.css?v=t510"><link rel="stylesheet" href="/guides/sony-wh-1000xm5-mac/guide.css?v=t510"><link rel="stylesheet" href="/guides/editorial.css?v=t510"><link rel="stylesheet" href="/assets/unslop-guide.css?v=1">
 </head>
-<body class="xm5-guide">
-<style id="beta-ribbon-css">.beta-ribbon{position:relative;z-index:60;background:linear-gradient(90deg,#0a66ff,#7a3cff);color:#fff;font:600 14px/1.35 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',sans-serif;text-align:center;padding:10px 16px}.beta-ribbon a{color:#fff;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:5px 14px;margin-left:10px;white-space:nowrap;display:inline-block;text-decoration:none;font-weight:700}.beta-ribbon a:hover{background:#fff;color:#0a66ff}.beta-ribbon .muted-r{opacity:.85;font-weight:500}@media(max-width:640px){.beta-ribbon{font-size:13px}.beta-ribbon a{margin:6px 0 0}}</style>
-<div class="beta-ribbon" role="region" aria-label="Beta testers wanted">🎧 <strong>Beta testers wanted:</strong> <span class="muted-r">free Mac app for Sony headphones (macOS 14+). Tell us your model, we'll make it work.</span><a href="https://testflight.apple.com/join/e7S1TqA1">Become a beta tester →</a></div>
-  <a class="skip-link" href="#guide">Skip to guide</a>
-  <header class="top">
-    <div class="wrap">
-      <img src="../../icon.png" alt="" width="28" height="28">
-      <a class="guide-brand" href="../../?lang=en">Headphone Control</a>
-      <nav aria-label="Main navigation">
-        <a href="../../?lang=en">The app</a>
-        <a href="#tester-checklist">Test</a>
-      </nav>
-    </div>
-  </header>
+<body class="xm5-guide seo-page">
+<a class="skip-link" href="#guide">Skip to guide</a>
+  <header class="top home-top"><div class="wrap"><img src="/icon.png" alt="" width="28" height="28"><a class="guide-brand" href="/?lang=en">Headphone Control</a><nav aria-label="Main navigation"><a href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-nav"><strong>Get the app</strong></a><a href="/guides/">Guides</a><a href="/en/brands/">Brands</a><span class="lang"><a href="/tr/guides/sony-wh-1000xm4-xm5-xm6-mac/" lang="tr" hreflang="tr">TR</a><a href="/guides/sony-wh-1000xm4-xm5-xm6-mac/" lang="en" hreflang="en" class="on" aria-current="page">EN</a></span></nav></div></header>
 
   <main class="wrap" id="guide">
-<style id="join-box-css">.jbx{margin:22px 0 26px;padding:20px 22px;border:2px solid var(--accent,#0a66ff);border-radius:18px;background:linear-gradient(135deg,var(--accent-soft,#0a66ff14),transparent 70%),var(--card,#fff);color:var(--fg,#1d1d1f);font-size:16px;line-height:1.5;text-align:left}.jbx-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.jbx h2{margin:0;font-size:21px;line-height:1.25;border:0;padding:0}.jbx-sub{margin:4px 0 0;color:var(--muted,#6e6e73);font-size:14px}.jbx-btn{display:inline-block;background:var(--button-bg,#0756d4);color:var(--button-fg,#fff)!important;font-weight:700;border-radius:999px;padding:11px 20px;text-decoration:none!important;white-space:nowrap}.jbx-btn:hover{filter:brightness(1.08)}.jbx ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:jbx}.jbx li{counter-increment:jbx;background:var(--card,#fff);border:1px solid var(--line,#d2d2d7);border-radius:12px;padding:10px 12px 10px 44px;position:relative;font-size:15px;margin:0}.jbx li::before{content:counter(jbx);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--accent,#0a66ff);color:#fff;font:700 13px/22px -apple-system,sans-serif;text-align:center}.jbx-models{margin:14px 0 0;font-size:14px;color:var(--muted,#6e6e73)}.jbx-models b{color:var(--fg,#1d1d1f)}.jbx-tag{display:inline-block;border-radius:999px;padding:1px 8px;margin:2px 2px 0 0;font-size:13px;font-weight:600}.jbx-ok{background:#1f9d5530;color:inherit}.jbx-user{background:#e6a10030}.jbx-m{white-space:nowrap}.jbx-try{background:var(--accent-soft,#0a66ff14)}@media(max-width:720px){.jbx ol{grid-template-columns:1fr}.jbx-btn{width:100%;text-align:center}}</style><section class="jbx" id="join" aria-label="TestFlight"><div class="jbx-head"><div><h2>🎧 Join the free beta on TestFlight — about 30 seconds</h2><p class="jbx-sub">Runs on your Mac · macOS 14 or later · free, no account, no tracking</p></div><a class="jbx-btn" href="https://testflight.apple.com/join/e7S1TqA1">Join on TestFlight →</a></div><ol><li>Install &amp; open Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight app</a> on your Mac.</li><li>Click the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> (or the button above).</li><li>Click <b>Accept</b>, then <b>Install</b>. Accepting alone doesn’t install the app.</li></ol><p class="jbx-models"><b>Supported models:</b> <span class="jbx-tag jbx-ok">Earlier hardware test: WH-1000XM5</span> <span class="jbx-tag jbx-user">Experimental · WH-CH720N user report</span> <span class="jbx-tag jbx-try">Try &amp; report:</span> <span class="jbx-m">WH-1000XM4</span> · <span class="jbx-m">WH-1000XM6</span> · <span class="jbx-m">WF-1000XM4</span> · <span class="jbx-m">WF-1000XM5</span> · <span class="jbx-m">WF-1000XM6</span> · <span class="jbx-m">LinkBuds S/Fit/Open</span> · <span class="jbx-m">ULT WEAR</span></p></section>
-    <article>
+<article>
       <header class="guide-intro">
-        <h1>Sony WH-1000XM4, XM5 &amp; XM6 on Mac</h1>
-        <p>How Bluetooth multipoint, ANC control and call audio work on macOS, plus a 2-minute hardware check for WH-1000XM4 and WH-1000XM6 owners.</p>
-        <div class="cta-row">
-          <a class="btn" id="beta" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a>
-          <a class="btn ghost" href="#tester-checklist">2-minute XM4/XM6 check</a>
-        </div>
-      </header>
+<div class="intro-title"><h1>Sony WH-1000XM4, XM5 &amp; XM6 on Mac</h1></div>
+<div class="intro-side"><p class="lede">How Bluetooth multipoint, ANC control and call audio work on macOS, plus a 2-minute hardware check for WH-1000XM4 and WH-1000XM6 owners.</p>
+<div class="cta-pair"><a class="btn btn-xl" href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-hero">Get it free on the Mac App Store</a><a class="btn btn-xl secondary" href="#tester-checklist">2-minute XM4/XM6 check</a></div>
+<p class="cta-note">1.7 is live · macOS 14+ · <a href="/releases.html?lang=en#v1-7">Release notes</a></p>
 
-      <aside class="guide-scope" aria-label="Hardware testing status and requirements">
-        <p><strong>Honest testing status (macOS 14+ · Free · Closed source):</strong> Only the <strong>Sony WH-1000XM5</strong> has been verified on real hardware. <strong>WH-1000XM4</strong>, <strong>WH-1000XM6</strong>, <strong>WF-1000XM4/XM5/XM6</strong>, <strong>LinkBuds</strong> and <strong>ULT WEAR</strong> are implemented from the Sony protocol and remain <strong>untested</strong>; one beta tester reported the <strong>WH-CH720N</strong> works (user report, not developer-tested). If you own an XM4 or XM6, treat the beta as a hardware check rather than guaranteed support.</p>
+<details id="beta" class="beta-details"><summary>Testing an experimental model? Join TestFlight</summary><span id="join"></span><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><ol class="steps3"><li><b>Get TestFlight</b>Install Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> app on your Mac.</li><li><b>Accept</b>Open the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> and click <b>Accept</b>.</li><li><b>Click Install</b>Open TestFlight on your Mac and click <b>Install</b> next to Headphone Control. Accepting alone does not install the app.</li></ol><p>Apple’s invitation page may say macOS 13; the app needs macOS 14 or later.</p><p>The WH-1000XM5 is the only model tested on real hardware. All others are experimental: <a href="/?lang=en#models">model list</a>.</p></details></div>
+</header>
+
+      <aside class="guide-scope" aria-label="Testing status and requirements">
+        <p><strong>Honest testing status (macOS 14+ · Free · Closed source):</strong> Only the <strong>Sony WH-1000XM5</strong> has been verified on real hardware. <strong>WH-1000XM4</strong>, <strong>WH-1000XM6</strong>, <strong>WF-1000XM4/XM5/XM6</strong>, <strong>LinkBuds</strong> and <strong>ULT WEAR</strong> are implemented from the Sony protocol and remain <strong>untested</strong>; one beta tester reported the <strong>WH-CH720N</strong> works (user report, not developer-tested). If you own an XM4 or XM6, treat the app as a hardware check rather than guaranteed support.</p>
       </aside>
 
       <nav class="guide-contents" aria-label="On this page">
@@ -111,13 +52,14 @@
         <a href="#troubleshooting">Troubleshooting</a>
         <a href="#tester-checklist">2-minute hardware test</a>
         <a href="#compare">Compare apps</a>
+        <a href="#faq">Questions</a>
         <a href="#references">Sources</a>
       </nav>
 
       <section id="status">
         <h2>Which Sony models are tested vs. waiting for reports</h2>
         <p>Headphone Control talks directly over a Bluetooth RFCOMM channel using macOS IOBluetooth, with no Sony account and no internet access. Because Sony firmware and protocol fields vary between generations, each model needs real-device verification.</p>
-        <table class="model-table">
+        <table class="option-table">
           <caption>Current verification status in Headphone Control (macOS 14+)</caption>
           <thead>
             <tr>
@@ -175,7 +117,7 @@
             <p>On tested WH-1000XM5 hardware, Headphone Control lets you inspect paired multipoint devices from the menu bar, pull playback over to your Mac with one click (<strong>Play on Mac</strong>, also available via a keyboard shortcut or Control Center on macOS 26), or switch automatically when the Mac starts playing audio.</p>
             <details id="launcher-shortcuts">
               <summary>Run Play on Mac from Raycast or Alfred</summary>
-              <p>After installing the beta, open Apple Shortcuts, create a shortcut named <strong>Headphone Control Play on Mac</strong>, and add Headphone Control’s <strong>Play on Mac</strong> action. Run it once in Shortcuts with the headphones connected.</p>
+              <p>After installing the app, open Apple Shortcuts, create a shortcut named <strong>Headphone Control Play on Mac</strong>, and add Headphone Control’s <strong>Play on Mac</strong> action. Run it once in Shortcuts with the headphones connected.</p>
               <ul>
                 <li><strong>Raycast:</strong> Open <strong>Create Quicklink</strong> and save <code>shortcuts://run-shortcut?name=Headphone%20Control%20Play%20on%20Mac</code>. Find the Quicklink in Raycast or assign it a hotkey. <a href="https://manual.raycast.com/quicklinks">Raycast Quicklinks manual</a></li>
                 <li><strong>Alfred:</strong> Install the Shortcuts workflow from Alfred Gallery (requires Powerpack). Enter <code>sc</code> followed by the shortcut’s name and press Return. <a href="https://alfred.app/workflows/alfredapp/shortcuts/">Alfred Shortcuts workflow</a></li>
@@ -193,7 +135,7 @@
 
       <section id="troubleshooting">
         <h2>Common Mac connection, multipoint &amp; audio fixes</h2>
-        <p>Work through the symptom that matches what you hear. These isolate macOS Bluetooth behavior from beta bugs.</p>
+        <p>Work through the symptom that matches what you hear. These isolate macOS Bluetooth behavior from app bugs.</p>
         <div class="symptoms">
           <details open>
             <summary>Music plays on Mac, but Headphone Control cannot find my XM4 / XM5 / XM6</summary>
@@ -222,16 +164,16 @@
         <h2>2-minute hardware test for XM4, XM6 &amp; earbud owners</h2>
         <p>If you own an untested Sony model and a Mac on macOS 14+, you can give us actionable hardware signal in four quick steps:</p>
         <ol class="setup-steps">
-          <li><strong>Install via TestFlight:</strong> Get <a href="https://apps.apple.com/app/testflight/id899247664">Apple TestFlight for Mac</a>, open the <a href="https://testflight.apple.com/join/e7S1TqA1">beta link</a>, click <strong>Accept</strong>, then click <strong>Install</strong> and allow Bluetooth access on first launch.</li>
+          <li><strong>Install the app:</strong> Get <a href="https://apps.apple.com/app/id6833635897?mt=12">1.7 from the Mac App Store</a> for free, or join the <a href="https://testflight.apple.com/join/e7S1TqA1">TestFlight beta</a> (<strong>Accept</strong>, then <strong>Install</strong>). Allow Bluetooth access on first launch.</li>
           <li><strong>Prepare Bluetooth:</strong> Pair and connect your headphones in <strong>System Settings → Bluetooth</strong>, close Sony's phone app, and open the headphone icon in the Mac menu bar.</li>
           <li><strong>Run 4 fast checks:</strong> Does your model show <strong>Connected</strong>? Do <strong>Noise Canceling / Ambient Sound / Off</strong> switch audibly? Does an <strong>EQ preset</strong> (e.g. Bass Boost vs Off) change sound? Do <strong>Multipoint</strong> devices and <strong>Battery %</strong> show accurately?</li>
           <li><strong>Send your result (even if it failed to connect):</strong> Pick your model below to open a pre-filled email, use <strong>Send Beta Feedback</strong> inside TestFlight, or <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">open a GitHub model report</a>.</li>
         </ol>
 
         <div class="report-grid">
-          <a class="mail" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WH-1000XM4&amp;body=Headphones%3A%20Sony%20WH-1000XM4%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WH-1000XM4</a>
-          <a class="mail" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WH-1000XM6&amp;body=Headphones%3A%20Sony%20WH-1000XM6%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WH-1000XM6</a>
-          <a class="mail" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WF%20%2F%20LinkBuds%20%2F%20Other&amp;body=Headphones%3A%20%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WF / LinkBuds / Other</a>
+          <a class="btn secondary" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WH-1000XM4&amp;body=Headphones%3A%20Sony%20WH-1000XM4%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WH-1000XM4</a>
+          <a class="btn secondary" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WH-1000XM6&amp;body=Headphones%3A%20Sony%20WH-1000XM6%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WH-1000XM6</a>
+          <a class="btn secondary" href="mailto:ruzgarnos@gmail.com?subject=Model%20report%3A%20WF%20%2F%20LinkBuds%20%2F%20Other&amp;body=Headphones%3A%20%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AMultipoint%20%2F%20ANC%20%2F%20EQ%20%2F%20battery%3A%0A%0ASteps%20to%20reproduce%3A%0AWhat%20happened%3A%0A">Report WF / LinkBuds / Other</a>
         </div>
         <p class="small muted">Optionally include <strong>Settings → Diagnostics → Copy report</strong> when reporting connection issues. <a href="../sony-wh-1000xm5-mac/report-template.txt" download>Download plain-text report template</a>.</p>
       </section>
@@ -239,16 +181,21 @@
       <section id="compare">
         <h2>Looking at other Mac apps?</h2>
         <p>If you want open-source code or need features Headphone Control does not have, other third-party apps exist. See <a href="../sony-headphones-mac-apps/">Mac app options for Sony headphones compared</a> for what to check before choosing one.</p>
-
-        <div class="bottom-cta">
-          <h3>Try Headphone Control on your Mac</h3>
-          <p class="muted">Free · Closed source · macOS 14+ · Tested on WH-1000XM5; hardware feedback needed for XM4, XM6 and Sony earbuds.</p>
-          <div class="cta-row">
-            <a class="btn" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a>
-            <a class="btn ghost" href="https://youtu.be/uqtUES3l6HQ">Watch 88s XM5 demo</a>
-          </div>
-        </div>
       </section>
+<section id="faq">
+<h2>Questions</h2>
+<div class="symptoms"><details><summary>Has Headphone Control been tested on WH-1000XM4 and WH-1000XM6?</summary><p>No. Only the Sony WH-1000XM5 has been tested on real hardware so far. WH-1000XM4, WH-1000XM6, WF-1000XM4/XM5/XM6, LinkBuds, WH-CH720N and ULT WEAR are implemented from the Sony Bluetooth protocol and still need hardware reports from owners.</p></details>
+<details><summary>Why does music play on Mac while Headphone Control cannot find my Sony headphones?</summary><p>Mac audio playback and settings control use separate Bluetooth layers. Check System Settings → Privacy &amp; Security → Bluetooth for Headphone Control, close Sony's headphone app on your phone so it does not hold the control channel, then click Scan again.</p></details>
+<details><summary>Why do Sony WH-1000XM headphones sound flat or muffled on Mac during calls?</summary><p>When an app uses the headphone microphone, macOS switches Bluetooth to a lower-bandwidth call profile. Quit the call app or select the Mac's built-in microphone for input, then reselect the headphones in Sound Output.</p></details></div></section>
+<section class="guide-cta" id="download">
+<h2>Try it free on your Mac</h2>
+<p class="join-lede">Free · closed source · macOS 14+. Two ways: 1.7 on the Mac App Store, or the free TestFlight beta for experimental tests.</p>
+<div class="store-choice">
+<div class="store-opt"><a class="mas-badge" href="https://apps.apple.com/app/id6833635897" data-cta="mas"><img src="/assets/badges/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></a><p><b>Version 1.7 on the App Store</b></p><p>Sony ANC/EQ, 17 Sony models and experimental brand adapters (off by default).</p></div>
+<div class="store-opt"><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><p>Free beta on TestFlight. Install Apple’s TestFlight app, then click Accept and Install.</p></div>
+</div>
+<p class="small muted store-tested">Only the WH-1000XM5 has been tested on real hardware. Other models are experimental.</p>
+<a class="demo-link" href="https://youtu.be/uqtUES3l6HQ">Watch 88s demo</a></section>
 
       <section id="references" class="guide-references">
         <h2>Verified help &amp; related guides</h2>
@@ -256,7 +203,7 @@
           <li><a href="../sony-wh-1000xm5-mac/">WH-1000XM5 on Mac: full setup, ANC &amp; EQ walkthrough</a></li>
           <li><a href="../sony-xm5-zoom-teams-calls-mac/">XM5 on Zoom, Teams &amp; Meet: fix muffled call audio</a></li>
           <li><a href="../sony-headphones-mac-apps/">Mac app options for Sony headphones compared</a></li>
-          <li><a href="../../?lang=en#models">Full 9-model compatibility &amp; report links</a></li>
+          <li><a href="../../?lang=en#models">Compatibility list for every model &amp; report links</a></li>
           <li><a href="https://support.apple.com/guide/mac-help/connect-a-wireless-accessory-blth1004/mac">Apple: Connect a Bluetooth device with your Mac</a></li>
           <li><a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">Apple: Change the sound output settings on Mac</a></li>
           <li><a href="https://support.apple.com/en-us/102217">Apple: If sound quality is reduced with Bluetooth headphones</a></li>
@@ -266,12 +213,11 @@
     </article>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <p>Headphone Control is not affiliated with, endorsed or sponsored by Sony Group Corporation. Sony, WH-1000XM, WF-1000XM, LinkBuds and ULT WEAR are Sony trademarks. Mac is an Apple trademark.</p>
-      <p><a href="../../?lang=en">Headphone Control</a> · <a href="../sony-wh-1000xm5-mac/">XM5 guide</a> · <a href="../sony-headphones-mac-apps/">Compare Mac apps</a> · <a href="../../press/?lang=en">Press kit</a> · <a href="../../privacy.html?lang=en">Privacy</a></p>
-    <!-- T64 hub --><p><a href="/guides/">Sony headphones on Mac: all guides (EN)</a> · <a href="/tr/guides/">Mac’te Sony kulaklık rehberleri (TR)</a></p><!-- /T64 hub --></div>
-  </footer>
+  <footer><div class="wrap">
+<p>Headphone Control is not affiliated with, endorsed or sponsored by Sony Group Corporation. Sony, WH-1000XM, WF-1000XM, LinkBuds and ULT WEAR are Sony trademarks. Apple, the Apple logo, Mac and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+<p><a href="/?lang=en">Headphone Control</a> · <a href="/guides/">Guides</a> · <a href="/en/brands/">Brands</a> · <a href="/en/verify/">Verification</a> · <a href="/privacy.html?lang=en">Privacy</a> · <a href="/press/?lang=en">Press kit</a></p>
+</div></footer>
 <script src="/assets/join.js?v=t510" defer></script>
+<script src="/assets/beta-disclosure.js" defer></script>
 </body>
 </html>

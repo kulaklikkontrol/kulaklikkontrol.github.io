@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sony WH-1000XM5 on Mac: setup, ANC &amp; EQ | Headphone Control</title>
-  <meta name="description" content="Pair your Sony WH-1000XM5 with a Mac, use Headphone Control for ANC, ambient sound and EQ, and troubleshoot connection problems with a useful beta report.">
+  <meta name="description" content="Pair your Sony WH-1000XM5 with a Mac, use Headphone Control for ANC, ambient sound and EQ, and troubleshoot connection problems with a useful report.">
   <link rel="canonical" href="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/">
   <meta property="og:title" content="Sony WH-1000XM5 on Mac: setup, ANC &amp; EQ">
-  <meta property="og:description" content="A practical XM5 guide with real app screenshots, connection checks and a beta report template. Free, closed-source Mac app; macOS 14+.">
+  <meta property="og:description" content="A practical XM5 guide with real app screenshots, connection checks and a report template. Free, closed-source Mac app; macOS 14+.">
   <meta property="og:image" content="https://kulaklikkontrol.github.io/assets/seo/xm5-en.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,46 +20,25 @@
   <meta name="twitter:image" content="https://kulaklikkontrol.github.io/assets/seo/xm5-en.png">
   <meta name="twitter:image:alt" content="Sony WH-1000XM5 on Mac guide card with three real Headphone Control screenshots: noise canceling, ambient sound and equalizer.">
   <link rel="icon" href="../../icon.png">
-  <link rel="stylesheet" href="../../style.css?v=t510">
-  <link rel="stylesheet" href="guide.css?v=t510">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Sony WH-1000XM5 on Mac: setup, ANC and EQ",
-    "description": "Pairing, noise control, equalizer settings and connection troubleshooting for WH-1000XM5 owners using Headphone Control on a Mac.",
-    "inLanguage": "en",
-    "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
-    "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/",
-    "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/",
-    "image": "https://kulaklikkontrol.github.io/press/assets/screenshot-anc.png",
-    "publisher": {"@type": "Organization", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/"}
-  }
-  </script>
-<!-- T64 additions --><link rel="alternate" hreflang="en" href="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/"><link rel="alternate" hreflang="tr" href="https://kulaklikkontrol.github.io/tr/guides/sony-wh-1000xm5-mac/"><link rel="alternate" hreflang="x-default" href="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://kulaklikkontrol.github.io/#software", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://testflight.apple.com/join/e7S1TqA1", "description": "Free · closed source · macOS 14+. Only the WH-1000XM5 was tested on hardware in an earlier build. Other models are experimental, including the WH-CH720N with one positive user report: report your result in Discussion #2 . Independently developed; not affiliated with Sony."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I update Sony firmware with Headphone Control?", "acceptedAnswer": {"@type": "Answer", "text": "No. Use Sony Sound Connect on your phone for firmware updates. Headphone Control changes daily settings on a Mac."}}, {"@type": "Question", "name": "Does the WH-1000XM5 test include the WF-1000XM5 earbuds?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only the WH-1000XM5 over-ear model has been tested on real hardware. WF-1000XM5 and the other models remain untested."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Set up WH-1000XM5 on a Mac", "inLanguage": "en", "step": [{"@type": "HowToStep", "name": "Set up Bluetooth audio", "text": "Pair the headphones in macOS Bluetooth settings and select them as the sound output.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}, {"@type": "HowToStep", "name": "Install the beta", "text": "Install Apple TestFlight on the Mac, accept the invitation, then install Headphone Control.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}, {"@type": "HowToStep", "name": "Open the panel", "text": "Open Headphone Control, allow Bluetooth access if requested, and select the paired WH-1000XM5.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}]}</script><!-- /T64 additions --></head>
-<body class="xm5-guide">
-<style id="beta-ribbon-css">.beta-ribbon{position:relative;z-index:60;background:linear-gradient(90deg,#0a66ff,#7a3cff);color:#fff;font:600 14px/1.35 -apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',sans-serif;text-align:center;padding:10px 16px}.beta-ribbon a{color:#fff;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:5px 14px;margin-left:10px;white-space:nowrap;display:inline-block;text-decoration:none;font-weight:700}.beta-ribbon a:hover{background:#fff;color:#0a66ff}.beta-ribbon .muted-r{opacity:.85;font-weight:500}@media(max-width:640px){.beta-ribbon{font-size:13px}.beta-ribbon a{margin:6px 0 0}}</style>
-<div class="beta-ribbon" role="region" aria-label="Beta testers wanted">🎧 <strong>Beta testers wanted:</strong> <span class="muted-r">free Mac app for Sony headphones (macOS 14+). Tell us your model, we'll make it work.</span><a href="https://testflight.apple.com/join/e7S1TqA1">Become a beta tester →</a></div>
-  <a class="skip-link" href="#guide">Skip to guide</a>
-  <header class="top">
-    <div class="wrap">
-      <img src="../../icon.png" alt="" width="28" height="28">
-      <a class="guide-brand" href="../../?lang=en">Headphone Control</a>
-      <nav aria-label="Main navigation"><!-- T64 additions --><a href="/tr/guides/sony-wh-1000xm5-mac/" lang="tr" hreflang="tr">TR</a><!-- /T64 additions --><a href="../../?lang=en">The app</a><a href="#troubleshooting">Help</a></nav>
-    </div>
-  </header>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Sony WH-1000XM5 on Mac: setup, ANC and EQ", "description": "Pairing, noise control, equalizer settings and connection troubleshooting for WH-1000XM5 owners using Headphone Control on a Mac.", "inLanguage": "en", "datePublished": "2026-11-16", "dateModified": "2026-12-23", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/", "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/", "image": "https://kulaklikkontrol.github.io/press/assets/screenshot-anc.png", "publisher": {"@type": "Organization", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/"}}</script>
+<!-- T64 additions --><link rel="alternate" hreflang="en" href="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/"><link rel="alternate" hreflang="tr" href="https://kulaklikkontrol.github.io/tr/guides/sony-wh-1000xm5-mac/"><link rel="alternate" hreflang="x-default" href="https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://kulaklikkontrol.github.io/#software", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/", "operatingSystem": "macOS 14+", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://testflight.apple.com/join/e7S1TqA1", "description": "Free · closed source · macOS 14+. Only the WH-1000XM5 was tested on hardware in an earlier build. Other models are experimental, including the WH-CH720N with one positive user report: report your result in Discussion #2 . Independently developed; not affiliated with Sony.", "installUrl": "https://apps.apple.com/app/id6833635897"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I update Sony firmware with Headphone Control?", "acceptedAnswer": {"@type": "Answer", "text": "No. Use Sony Sound Connect on your phone for firmware updates. Headphone Control changes daily settings on a Mac."}}, {"@type": "Question", "name": "Does the WH-1000XM5 test include the WF-1000XM5 earbuds?", "acceptedAnswer": {"@type": "Answer", "text": "No. Only the WH-1000XM5 over-ear model has been tested on real hardware. WF-1000XM5 and the other models remain untested."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Set up WH-1000XM5 on a Mac", "inLanguage": "en", "step": [{"@type": "HowToStep", "name": "Set up Bluetooth audio", "text": "Pair the headphones in macOS Bluetooth settings and select them as the sound output.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}, {"@type": "HowToStep", "name": "Install Headphone Control", "text": "Install Headphone Control from the Mac App Store and allow Bluetooth access.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}, {"@type": "HowToStep", "name": "Open the panel", "text": "Open Headphone Control, allow Bluetooth access if requested, and select the paired WH-1000XM5.", "url": "https://kulaklikkontrol.github.io/guides/sony-wh-1000xm5-mac/#setup"}]}</script><!-- /T64 additions --><link rel="stylesheet" href="/style.css?v=t510"><link rel="stylesheet" href="/guides/sony-wh-1000xm5-mac/guide.css?v=t510"><link rel="stylesheet" href="/guides/editorial.css?v=t510"><link rel="stylesheet" href="/assets/unslop-guide.css?v=1">
+</head>
+<body class="xm5-guide seo-page">
+<a class="skip-link" href="#guide">Skip to guide</a>
+  <header class="top home-top"><div class="wrap"><img src="/icon.png" alt="" width="28" height="28"><a class="guide-brand" href="/?lang=en">Headphone Control</a><nav aria-label="Main navigation"><a href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-nav"><strong>Get the app</strong></a><a href="/guides/">Guides</a><a href="/en/brands/">Brands</a><span class="lang"><a href="/tr/guides/sony-wh-1000xm5-mac/" lang="tr" hreflang="tr">TR</a><a href="/guides/sony-wh-1000xm5-mac/" lang="en" hreflang="en" class="on" aria-current="page">EN</a></span></nav></div></header>
 
   <main class="wrap" id="guide">
-<style id="join-box-css">.jbx{margin:22px 0 26px;padding:20px 22px;border:2px solid var(--accent,#0a66ff);border-radius:18px;background:linear-gradient(135deg,var(--accent-soft,#0a66ff14),transparent 70%),var(--card,#fff);color:var(--fg,#1d1d1f);font-size:16px;line-height:1.5;text-align:left}.jbx-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.jbx h2{margin:0;font-size:21px;line-height:1.25;border:0;padding:0}.jbx-sub{margin:4px 0 0;color:var(--muted,#6e6e73);font-size:14px}.jbx-btn{display:inline-block;background:var(--button-bg,#0756d4);color:var(--button-fg,#fff)!important;font-weight:700;border-radius:999px;padding:11px 20px;text-decoration:none!important;white-space:nowrap}.jbx-btn:hover{filter:brightness(1.08)}.jbx ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:jbx}.jbx li{counter-increment:jbx;background:var(--card,#fff);border:1px solid var(--line,#d2d2d7);border-radius:12px;padding:10px 12px 10px 44px;position:relative;font-size:15px;margin:0}.jbx li::before{content:counter(jbx);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--accent,#0a66ff);color:#fff;font:700 13px/22px -apple-system,sans-serif;text-align:center}.jbx-models{margin:14px 0 0;font-size:14px;color:var(--muted,#6e6e73)}.jbx-models b{color:var(--fg,#1d1d1f)}.jbx-tag{display:inline-block;border-radius:999px;padding:1px 8px;margin:2px 2px 0 0;font-size:13px;font-weight:600}.jbx-ok{background:#1f9d5530;color:inherit}.jbx-user{background:#e6a10030}.jbx-m{white-space:nowrap}.jbx-try{background:var(--accent-soft,#0a66ff14)}@media(max-width:720px){.jbx ol{grid-template-columns:1fr}.jbx-btn{width:100%;text-align:center}}</style><section class="jbx" id="join" aria-label="TestFlight"><div class="jbx-head"><div><h2>🎧 Join the free beta on TestFlight — about 30 seconds</h2><p class="jbx-sub">Runs on your Mac · macOS 14 or later · free, no account, no tracking</p></div><a class="jbx-btn" href="https://testflight.apple.com/join/e7S1TqA1">Join on TestFlight →</a></div><ol><li>Install &amp; open Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight app</a> on your Mac.</li><li>Click the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> (or the button above).</li><li>Click <b>Accept</b>, then <b>Install</b>. Accepting alone doesn’t install the app.</li></ol><p class="jbx-models"><b>Supported models:</b> <span class="jbx-tag jbx-ok">Earlier hardware test: WH-1000XM5</span> <span class="jbx-tag jbx-user">Experimental · WH-CH720N user report</span> <span class="jbx-tag jbx-try">Try &amp; report:</span> <span class="jbx-m">WH-1000XM4</span> · <span class="jbx-m">WH-1000XM6</span> · <span class="jbx-m">WF-1000XM4</span> · <span class="jbx-m">WF-1000XM5</span> · <span class="jbx-m">WF-1000XM6</span> · <span class="jbx-m">LinkBuds S/Fit/Open</span> · <span class="jbx-m">ULT WEAR</span></p></section>
-    <article>
+<article>
       <header class="guide-intro">
-        <h1>Sony WH-1000XM5 on Mac</h1>
-        <p>Pair your headphones, change ANC and EQ from the menu bar, and work through connection problems.</p>
-        <a class="btn" id="beta" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a>
-      </header>
+<div class="intro-title"><h1>Sony WH-1000XM5 on Mac</h1></div>
+<div class="intro-side"><p class="lede">Pair your headphones, change ANC and EQ from the menu bar, and work through connection problems.</p>
+<div class="cta-pair"><a class="btn btn-xl" href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-hero">Get it free on the Mac App Store</a></div>
+<p class="cta-note">1.7 is live · macOS 14+ · <a href="/releases.html?lang=en#v1-7">Release notes</a></p>
 
-      <aside class="guide-scope" aria-label="Requirements and testing status">
+<details id="beta" class="beta-details"><summary>Testing an experimental model? Join TestFlight</summary><span id="join"></span><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><ol class="steps3"><li><b>Get TestFlight</b>Install Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> app on your Mac.</li><li><b>Accept</b>Open the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> and click <b>Accept</b>.</li><li><b>Click Install</b>Open TestFlight on your Mac and click <b>Install</b> next to Headphone Control. Accepting alone does not install the app.</li></ol><p>Apple’s invitation page may say macOS 13; the app needs macOS 14 or later.</p><p>The WH-1000XM5 is the only model tested on real hardware. All others are experimental: <a href="/?lang=en#models">model list</a>.</p></details></div>
+</header>
+
+      <aside class="guide-scope" aria-label="Testing status and requirements">
         <p><strong>macOS 14+ · Free · Closed source.</strong> This guide uses Headphone Control, an independent app with real WH-1000XM5 hardware testing. Other models have not been tested on hardware.</p>
       </aside>
 
@@ -70,13 +49,11 @@
       <section id="setup">
         <h2>Start with the Mac connection</h2>
         <ol class="setup-steps">
-          <li><strong>Install the beta (macOS 14 or later).</strong>
+          <li><strong>Install Headphone Control (macOS 14 or later).</strong>
             <ol class="install-substeps">
-              <li>Get <a href="https://apps.apple.com/app/testflight/id899247664">Apple’s TestFlight app</a> from the Mac App Store and open it once.</li>
-              <li>Open the beta invitation above and choose <strong>Accept</strong>. Accepting alone does not install Headphone Control.</li>
-              <li>In TestFlight, select <strong>Headphone Control</strong> and click <strong>Install</strong>, then <strong>Open</strong>. No Install button usually means the Mac is older than macOS 14 (Apple’s generic page says macOS 13, but this app needs 14).</li>
-              <li>On first launch, click <strong>Allow</strong> when macOS asks for Bluetooth access.</li>
-            </ol>
+<li>Get <a href="https://apps.apple.com/app/id6833635897?mt=12">Headphone Control from the Mac App Store</a>. It is free. If the Mac App Store does not let you install it, check that the Mac runs macOS 14 or later.</li>
+<li>Open it and click <strong>Allow</strong> when macOS asks for Bluetooth access.</li>
+</ol>
           </li>
           <li><strong>Pair the XM5.</strong> On the Mac, open <strong>System Settings → Bluetooth</strong>. If the headphones are already listed, connect them. Otherwise, put the XM5 in pairing mode: a new or reset pair does this when first turned on; if it already knows another device, hold the power button for about 5 seconds until the blue light flashes twice repeatedly. Then choose <strong>WH-1000XM5 → Connect</strong> on the Mac. Details are in <a href="https://helpguide.sony.net/mdr/wh1000xm5/v1/en/contents/TP1000536739.html">Sony’s Mac pairing page</a>.</li>
           <li><strong>Open Headphone Control.</strong> Allow Bluetooth access if macOS asks. If you previously denied it, check <strong>System Settings → Privacy &amp; Security → Bluetooth</strong>. Open the headphone icon in the menu bar.</li>
@@ -136,7 +113,7 @@
 
       <section id="troubleshooting">
         <h2>Find the part that is not connecting</h2>
-        <p>Start with the symptom you see. These checks help isolate a beta problem; they are not a guaranteed fix.</p>
+        <p>Start with the symptom you see. These checks help isolate an app problem; they are not a guaranteed fix.</p>
         <div class="symptoms">
           <details open>
             <summary>The XM5 is missing from Mac Bluetooth settings</summary>
@@ -168,7 +145,7 @@
 
       <section id="report">
         <h2>A short report that helps reproduce it</h2>
-        <p>Include the app version and build shown in TestFlight. “Connected for music, but ANC did not change” is more useful than “doesn’t work.”</p>
+        <p>Include the app version, plus the build number if you use the TestFlight beta. “Connected for music, but ANC did not change” is more useful than “doesn’t work.”</p>
         <pre class="report-template">Headphones: Sony WH-1000XM5
 Firmware (if known):
 Mac model / macOS version:
@@ -184,8 +161,8 @@ Steps to reproduce:
 Expected result:
 What happened:
 After reconnecting:</pre>
-        <p><a class="mail" href="mailto:ruzgarnos@gmail.com?subject=XM5%20Mac%20beta%20report&amp;body=Headphones%3A%20Sony%20WH-1000XM5%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AANC%20%2F%20ambient%20%2F%20EQ%3A%0A%0ASteps%20to%20reproduce%3A%0AExpected%20result%3A%0AWhat%20happened%3A%0AAfter%20reconnecting%3A%0A">Email a report</a></p>
-        <p>You can also use <strong>Send Beta Feedback</strong> in TestFlight or <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">open a GitHub model report</a>. No GitHub account is needed to email us.</p>
+        <p><a class="btn secondary" href="mailto:ruzgarnos@gmail.com?subject=XM5%20Mac%20beta%20report&amp;body=Headphones%3A%20Sony%20WH-1000XM5%0AFirmware%20%28if%20known%29%3A%0AMac%20model%20%2F%20macOS%20version%3A%0AHeadphone%20Control%20version%20%2F%20build%3A%0APhone%20or%20second%20device%20connected%3A%0A%0AMac%20Bluetooth%20connected%3A%0AMusic%20plays%20from%20the%20Mac%3A%0AApp%20shows%20Connected%3A%0AANC%20%2F%20ambient%20%2F%20EQ%3A%0A%0ASteps%20to%20reproduce%3A%0AExpected%20result%3A%0AWhat%20happened%3A%0AAfter%20reconnecting%3A%0A">Email a report</a></p>
+        <p>If you use the beta, <strong>Send Beta Feedback</strong> in TestFlight works too. You can also <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml">open a GitHub model report</a>. No GitHub account is needed to email us.</p>
         <p class="small muted">For connection failures, optionally include <strong>Settings → Diagnostics → Copy report</strong> from the app. Review it before sharing; GitHub issues are public.</p>
         <p class="small"><a href="report-template.txt" download>Download the report template</a></p>
       </section>
@@ -204,12 +181,25 @@ After reconnecting:</pre>
           <li><a href="https://support.apple.com/en-us/102217">Apple: If sound quality is reduced with Bluetooth headphones</a>.</li>
         </ul>
       </section>
-    <!-- T64 additions --><section id="next-steps"><h2>ANC, EQ and model-specific help</h2><p>For a focused walkthrough, see <a href="/guides/sony-anc-eq-mac/">how to change Sony ANC and EQ on Mac</a>. Start with Bluetooth audio, then verify each control separately. This app does not update headphone firmware; use Sony Sound Connect for that.</p><p><a href="/guides/sony-headphones-connect-mac/">Looking for Sony Headphones Connect for Mac?</a> · <a href="/guides/sony-headphones-mac-apps/">Compare the official iPhone app, macOS Bluetooth and Mac controllers</a>.</p><h2>Questions</h2><details><summary>Can I update Sony firmware with Headphone Control?</summary><p>No. Use Sony Sound Connect on your phone for firmware updates. Headphone Control changes daily settings on a Mac.</p></details><details><summary>Does the WH-1000XM5 test include the WF-1000XM5 earbuds?</summary><p>No. Only the WH-1000XM5 over-ear model has been tested on real hardware. WF-1000XM5 and the other models remain untested.</p></details></section><!-- /T64 additions --><!-- T94 status --><section id="model-status" class="comparison-section"><h2>Test status by model</h2><table class="option-table model-status"><thead><tr><th scope="col">Model</th><th scope="col">Status</th><th scope="col">Guide</th></tr></thead><tbody><tr><th scope="row">WH-1000XM5</th><td data-label="Status">Developer-tested on hardware</td><td data-label="Guide"><a href="/guides/sony-wh-1000xm5-mac/" aria-current="page">Mac guide</a></td></tr><tr><th scope="row">WH-CH720N</th><td data-label="Status">Experimental · one positive user report</td><td data-label="Guide"><a href="/guides/sony-wh-ch720n-mac/">Mac guide</a></td></tr><tr><th scope="row">WH-1000XM4</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-wh-1000xm4-mac/">Mac guide</a></td></tr><tr><th scope="row">WH-1000XM6</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-wh-1000xm6-mac/">Mac guide</a></td></tr><tr><th scope="row">WF-1000XM4</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-wf-1000xm4-mac/">Mac guide</a></td></tr><tr><th scope="row">WF-1000XM5</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-wf-1000xm5-mac/">Mac guide</a></td></tr><tr><th scope="row">ULT WEAR</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-ult-wear-mac/">Mac guide</a></td></tr><tr><th scope="row">LinkBuds</th><td data-label="Status">Experimental · hardware reports welcome</td><td data-label="Guide"><a href="/guides/sony-linkbuds-mac/">Mac guide</a></td></tr></tbody></table><p>Statuses change only with a real result. Own one of these? <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/discussions/2">Post what worked and what didn’t in Discussion #2</a>.</p></section><!-- /T94 status --></article>
+    <!-- T64 additions --><section id="next-steps"><h2>ANC, EQ and model-specific help</h2><p>For a focused walkthrough, see <a href="/guides/sony-anc-eq-mac/">how to change Sony ANC and EQ on Mac</a>. Start with Bluetooth audio, then verify each control separately. This app does not update headphone firmware; use Sony Sound Connect for that.</p><p><a href="/guides/sony-headphones-connect-mac/">Looking for Sony Headphones Connect for Mac?</a> · <a href="/guides/sony-headphones-mac-apps/">Compare the official iPhone app, macOS Bluetooth and Mac controllers</a>.</p></section>
+<section id="faq">
+<h2>Questions</h2>
+<div class="symptoms"><details><summary>Can I update Sony firmware with Headphone Control?</summary><p>No. Use Sony Sound Connect on your phone for firmware updates. Headphone Control changes daily settings on a Mac.</p></details><details><summary>Does the WH-1000XM5 test include the WF-1000XM5 earbuds?</summary><p>No. Only the WH-1000XM5 over-ear model has been tested on real hardware. WF-1000XM5 and the other models remain untested.</p></details></div></section><!-- /T64 additions --><!-- T94 status --><section id="model-status" class="comparison-section"><h2>Test status by model</h2><table class="option-table model-status"><thead><tr><th scope="col">Model</th><th scope="col">Status</th><th scope="col">Guide</th></tr></thead><tbody><tr><th scope="row">WH-1000XM5</th><td data-label="Status"><span class="badge ok">Developer-tested on hardware</span></td><td data-label="Guide"><a href="/guides/sony-wh-1000xm5-mac/" aria-current="page">Mac guide</a></td></tr><tr><th scope="row">WH-CH720N</th><td data-label="Status"><span class="badge user">Experimental · one positive user report</span></td><td data-label="Guide"><a href="/guides/sony-wh-ch720n-mac/">Mac guide</a></td></tr><tr><th scope="row">WH-1000XM4</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-wh-1000xm4-mac/">Mac guide</a></td></tr><tr><th scope="row">WH-1000XM6</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-wh-1000xm6-mac/">Mac guide</a></td></tr><tr><th scope="row">WF-1000XM4</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-wf-1000xm4-mac/">Mac guide</a></td></tr><tr><th scope="row">WF-1000XM5</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-wf-1000xm5-mac/">Mac guide</a></td></tr><tr><th scope="row">ULT WEAR</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-ult-wear-mac/">Mac guide</a></td></tr><tr><th scope="row">LinkBuds</th><td data-label="Status"><span class="badge">Experimental · hardware reports welcome</span></td><td data-label="Guide"><a href="/guides/sony-linkbuds-mac/">Mac guide</a></td></tr></tbody></table><p>Statuses change only with a real result. Own one of these? <a href="https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/discussions/2">Post what worked and what didn’t in Discussion #2</a>.</p></section><!-- /T94 status -->
+<section class="guide-cta" id="download">
+<h2>Try it free on your Mac</h2>
+<p class="join-lede">Free · closed source · macOS 14+. Two ways: 1.7 on the Mac App Store, or the free TestFlight beta for experimental tests.</p>
+<div class="store-choice">
+<div class="store-opt"><a class="mas-badge" href="https://apps.apple.com/app/id6833635897" data-cta="mas"><img src="/assets/badges/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></a><p><b>Version 1.7 on the App Store</b></p><p>Sony ANC/EQ, 17 Sony models and experimental brand adapters (off by default).</p></div>
+<div class="store-opt"><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><p>Free beta on TestFlight. Install Apple’s TestFlight app, then click Accept and Install.</p></div>
+</div>
+<p class="small muted store-tested">Only the WH-1000XM5 has been tested on real hardware. Other models are experimental.</p>
+<a class="demo-link" href="https://youtu.be/uqtUES3l6HQ">Watch 88s demo</a></section></article>
   </main>
   <footer><div class="wrap">
-    <p>Headphone Control is not affiliated with, endorsed or sponsored by Sony. Sony and WH-1000XM5 are Sony trademarks. Mac is an Apple trademark.</p>
-    <p><a href="../../?lang=en">Headphone Control</a> · <a href="../sony-wh-1000xm4-xm5-xm6-mac/">XM4/XM5/XM6 guide</a> · <a href="../sony-headphones-mac-apps/">Compare Mac apps</a> · <a href="../../privacy.html?lang=en">Privacy</a> · <a href="../../press/?lang=en">Press kit</a></p>
-  </div></footer>
+<p>Headphone Control is not affiliated with, endorsed or sponsored by Sony. Sony and WH-1000XM5 are Sony trademarks. Apple, the Apple logo, Mac and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+<p><a href="/?lang=en">Headphone Control</a> · <a href="/guides/">Guides</a> · <a href="/en/brands/">Brands</a> · <a href="/en/verify/">Verification</a> · <a href="/privacy.html?lang=en">Privacy</a> · <a href="/press/?lang=en">Press kit</a></p>
+</div></footer>
 <script src="/assets/join.js?v=t510" defer></script>
+<script src="/assets/beta-disclosure.js" defer></script>
 </body>
 </html>
