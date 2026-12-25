@@ -36,7 +36,7 @@
   </section>
 
   <div class="card" id="v1-8">
-    <!-- 1.8 yayına girince GG.AA.YYYY yerine yayın tarihini yaz / replace GG.AA.YYYY with the release date -->
+    <!-- 1.8 yayına girince GG.AA.YYYY yerine yayın tarihini yaz; yayımlanan yapı 1.8 (44) değilse “Dürüst durum” satırını düzelt / replace GG.AA.YYYY with the release date; if the released build is not 1.8 (44), correct the honest status line -->
     <h2 style="margin-top:0">1.8 <span class="badge">Mac App Store · GG.AA.YYYY</span></h2>
     <ul class="tr">
       <li><b>Yeni ad:</b> Kulaklık Kontrol’ün yeni adı Headphone Dial. Uygulama aynı; ayarlarınız ve profilleriniz korunur.</li>
@@ -44,9 +44,12 @@
       <li>Menü çubuğundaki pil yüzdesi kapatılabilir; simge daha az yer kaplar.</li>
       <li><b>Sony WH-1000XM5:</b> uygulama açılınca bazen boş kalan pil yüzdesi düzeltildi. Bu kulaklıkta çalışmayan dokunmatik panel anahtarı kaldırıldı.</li>
       <li>Pil geçmişi yeniden kaydediliyor. Grafik, güncellemeden sonraki kullanımla dolar.</li>
+      <li>Kulaklık kapalıyken “Bağlan”a basınca menü artık donmuyor. Bağlanırken “Vazgeç” diyebilir, olmazsa nedenini görebilirsiniz.</li>
+      <li>Otomatik kural bitince ortam sesi seviyesi ve “Sese odaklan” da önceki hâline dönüyor.</li>
       <li>Eksik çeviriler tamamlandı; uzun sekme adları artık kesilmiyor.</li>
       <li><b>Deneysel:</b> Sennheiser MOMENTUM 4 bir değişikliği uygulamazsa uygulama bunu söyler ve kulaklıktan okunan değeri gösterir. WH-1000XM3’te boş kalan Cihazlar sekmesi artık gösterilmiyor.</li>
       <li><b>Yeni deneysel sürücüler, varsayılan kapalı:</b> JBL LIVE 770NC, Tune 770NC ve Tune 670NC, CMF Buds Pro 2, REDMI Buds 8 Pro, QCY MeloBuds Pro, realme Buds Air7 Pro, Bose QC35 (birinci nesil). Ayarlar → Deneysel marka adaptörleri’nden açılır (Bose QC35: Ayarlar → Markalar → Bose).</li>
+      <li><b>Açık kaynak:</b> uygulamanın kodu artık <a href="https://github.com/kulaklikkontrol/headphone-dial">GitHub’da</a>, GPL-3.0 altında. Ad, simge ve mağaza görselleri lisansın dışında (<a href="license.html">Lisans</a>).</li>
     </ul>
     <ul class="en">
       <li><b>New name:</b> Headphone Control is now Headphone Dial. It’s the same app, and your settings and profiles are kept.</li>
@@ -54,12 +57,15 @@
       <li>The battery percentage in the menu bar can be turned off, so the icon takes less space.</li>
       <li><b>Sony WH-1000XM5:</b> fixed the battery percentage that was sometimes missing after the app opened. The touch panel switch was removed because it didn’t work on these headphones.</li>
       <li>Battery history is recorded again. The chart fills in as you use your headphones after the update.</li>
+      <li>The menu no longer freezes when you click Connect while the headphones are off. You can cancel, and if connecting fails the app tells you why.</li>
+      <li>When an automatic rule ends, the ambient sound level and Focus on voice go back to what they were.</li>
       <li>Missing translations were added, and long tab names are no longer cut off.</li>
       <li><b>Experimental:</b> if the Sennheiser MOMENTUM 4 doesn’t apply a change, the app says so and shows the value read from the headphones. The empty Devices tab no longer appears on the WH-1000XM3.</li>
       <li><b>New experimental drivers, off by default:</b> JBL LIVE 770NC, Tune 770NC and Tune 670NC, CMF Buds Pro 2, REDMI Buds 8 Pro, QCY MeloBuds Pro, realme Buds Air7 Pro, Bose QC35 (first generation). Turn them on in Settings → Experimental brand adapters (Bose QC35: Settings → Brands → Bose).</li>
+      <li><b>Open source:</b> the app’s code is now <a href="https://github.com/kulaklikkontrol/headphone-dial">on GitHub</a> under GPL-3.0. The name, icon and store images are not covered (<a href="license.html">License</a>).</li>
     </ul>
-    <p class="tr"><b>Dürüst durum:</b> Yalnız WH-1000XM5 gerçek donanımda test edildi; diğer modeller deneysel. XM5’teki son deneme 24.12.2026’da 1.8 (25) ile yapıldı (bağlantı ve pil geçmişi). Sonraki 1.8 (26)–(42) yapıları yalnız otomatik testlerle denendi, gerçek kulaklıkta denenmedi.</p>
-    <p class="en"><b>Honest status:</b> Only the WH-1000XM5 has been tested on real hardware; other models are experimental. The last XM5 check was on 24 Dec 2026 with 1.8 (25) (connection and battery history). The later builds, 1.8 (26) to (42), had automated tests only and were not tried on real headphones.</p>
+    <p class="tr"><b>Dürüst durum:</b> Yalnız WH-1000XM5 gerçek donanımda test edildi; diğer modeller deneysel. Geliştirici 1.8 (44)’ü 25.12.2026’da kendi XM5’inde denedi: kulaklık bağlandı ve denediği özellikler çalıştı. Hangi adımların denendiği tek tek kaydedilmedi.</p>
+    <p class="en"><b>Honest status:</b> Only the WH-1000XM5 has been tested on real hardware; other models are experimental. The developer tried 1.8 (44) on their own XM5 on 25 Dec 2026: it connected and the features they tried worked. The individual steps were not recorded.</p>
     <div class="cta">
       <a class="btn" href="https://apps.apple.com/app/id6833635897?mt=12"><span class="tr">Mac App Store’dan ücretsiz indir</span><span class="en">Get it free on the Mac App Store</span></a>
     </div>
