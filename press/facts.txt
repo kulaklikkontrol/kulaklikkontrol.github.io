@@ -12,7 +12,7 @@ Setup guide (WH-1000XM5 on Mac): https://kulaklikkontrol.github.io/guides/sony-w
 Contact: ruzgarnos@gmail.com
 Requires: macOS 14 or later
 Price: Free on the Mac App Store and in TestFlight
-Source: Closed source
+Source: Open source under GPL-3.0; the name, icon and store images are not covered: https://github.com/kulaklikkontrol/headphone-dial
 
 SHORT DESCRIPTION
 Headphone Control brings your already paired WH-1000XM5 back to the Mac from the menu bar. You can also opt in to automatic switching when Mac audio starts. Noise canceling, ambient sound and EQ are in the same menu.

@@ -36,6 +36,8 @@ Accepted on your iPhone? It’s already waiting in TestFlight on your Mac under 
 
 **Feedback:** send it from TestFlight or use the site’s support links. Include app version/build, headphone model and firmware, macOS version and one action that worked or failed. If needed, share the masked report privately from Settings → Diagnostics → Copy report.
 
+**Source code:** the app is open source under GPL-3.0, under its new name, Headphone Dial: [kulaklikkontrol/headphone-dial](https://github.com/kulaklikkontrol/headphone-dial). The name, icon and store images are not covered by the license. This repository holds the website.
+
 Not affiliated with or endorsed by Sony. "Sony", "WH-1000XM5" etc. are trademarks of their respective owners.
 
 ---
