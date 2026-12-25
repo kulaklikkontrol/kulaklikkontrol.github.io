@@ -1,5 +1,5 @@
 name: Model report
-description: Tell us how Headphone Control works with your Sony headphones
+description: Tell us how Headphone Dial works with your Sony headphones
 title: "Model report: "
 labels: ["model report"]
 body:
@@ -36,7 +36,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Headphone Control version / build
+      label: Headphone Dial version / build
       description: "Shown in TestFlight, or Settings > About in the app"
       placeholder: "1.1 (2)"
   - type: dropdown

@@ -1,4 +1,4 @@
-/* Headphone Control, localized homepages (/de/ /es/ /fr/ /ja/).
+/* Headphone Dial, localized homepages (/de/ /es/ /fr/ /ja/).
    Same direction as /assets/unslop-en.css: quiet macOS-native chrome, no gradients or glows,
    one accent action per block, a status dot instead of tinted pills.
    :root prefixes beat the inline <style> blocks that load later in <body>. */

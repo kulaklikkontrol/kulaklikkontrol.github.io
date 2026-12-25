@@ -1,5 +1,5 @@
 name: Compatibility report
-description: Tell us how Headphone Control works with your Sony model
+description: Tell us how Headphone Dial works with your Sony model
 title: "[Compat] <model> on macOS <version>"
 labels: ["compatibility"]
 body:
