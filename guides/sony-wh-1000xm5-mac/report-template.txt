@@ -1,9 +1,9 @@
-Headphone Control: XM5 Mac beta report
+Headphone Dial: XM5 Mac beta report
 
 Headphones: Sony WH-1000XM5
 Firmware (if known):
 Mac model / macOS version:
-Headphone Control version / build (in TestFlight):
+Headphone Dial version / build (in TestFlight):
 Phone or second device connected: yes / no
 
 Mac Bluetooth connected: yes / no

@@ -1,5 +1,5 @@
 // Device-aware TestFlight join flow (T160).
-// Headphone Control is a Mac-only app. Most visitors arrive from phones (Reddit, Bluesky),
+// Headphone Dial is a Mac-only app. Most visitors arrive from phones (Reddit, Bluesky),
 // accept on iPhone and never install on the Mac. This script intercepts TestFlight join links:
 //  - Mac: opens TestFlight in a new tab and shows the "click Install" next step.
 //  - iPhone/iPad: offers AirDrop/share to the Mac, copy, email, or accept now + reminder.
@@ -16,7 +16,7 @@
     tr: {
       macTitle: "Son adım: TestFlight’ta <b>Yükle</b>",
       mac1: "Açılan TestFlight sayfasında <b>View in TestFlight</b> → <b>Kabul Et</b>.",
-      mac2: "Mac’teki TestFlight’ta Kulaklık Kontrol’ün yanındaki <b>Yükle</b>’ye bas. Sadece kabul etmek uygulamayı kurmaz.",
+      mac2: "Mac’teki TestFlight’ta Headphone Dial’ın yanındaki <b>Yükle</b>’ye bas. Sadece kabul etmek uygulamayı kurmaz.",
       mac3: "TestFlight açılmadıysa önce <a href=\"" + TF_MAC + "\" target=\"_blank\" rel=\"noopener\">Mac App Store’dan TestFlight’ı kur</a>, sonra butona tekrar bas. macOS 14+ gerekir.",
       openTF: "TestFlight’ı aç",
       again: "Bağlantıyı tekrar aç",
@@ -33,13 +33,13 @@
       otherLede: "Bu cihaza kurulmaz. Bağlantıyı Mac’ine gönder, orada aç:",
       openAnyway: "Yine de TestFlight sayfasını aç",
       close: "Kapat",
-      mailSubj: "Headphone Control beta: Mac'imde aç",
+      mailSubj: "Headphone Dial beta: Mac'imde aç",
       mailBody: "Mac'inde bu bağlantıyı aç (önce Mac App Store'dan TestFlight kur):\n"
     },
     en: {
       macTitle: "Last step: click <b>Install</b> in TestFlight",
       mac1: "On the TestFlight page that opened: <b>View in TestFlight</b> → <b>Accept</b>.",
-      mac2: "In TestFlight on your Mac, click <b>Install</b> next to Headphone Control. Accepting alone doesn’t install the app.",
+      mac2: "In TestFlight on your Mac, click <b>Install</b> next to Headphone Dial. Accepting alone doesn’t install the app.",
       mac3: "TestFlight didn’t open? <a href=\"" + TF_MAC + "\" target=\"_blank\" rel=\"noopener\">Get TestFlight from the Mac App Store</a> first, then click the button again. Requires macOS 14+.",
       openTF: "Open TestFlight",
       again: "Open the link again",
@@ -56,7 +56,7 @@
       otherLede: "It won’t install on this device. Send the link to your Mac and open it there:",
       openAnyway: "Open the TestFlight page anyway",
       close: "Close",
-      mailSubj: "Headphone Control beta: open on my Mac",
+      mailSubj: "Headphone Dial beta: open on my Mac",
       mailBody: "Open this on your Mac (install TestFlight from the Mac App Store first):\n"
     }
   };
@@ -106,7 +106,7 @@
     var back = sheet(html);
     back.addEventListener("click", function (e) {
       var k = e.target.dataset && e.target.dataset.k;
-      if (k === "share") navigator.share({ title: "Headphone Control beta", url: href }).catch(function () {});
+      if (k === "share") navigator.share({ title: "Headphone Dial beta", url: href }).catch(function () {});
       if (k === "copy") {
         var done = function () { e.target.textContent = L.copied; };
         if (navigator.clipboard) navigator.clipboard.writeText(href).then(done, function () { prompt("", href); });

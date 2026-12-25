@@ -1,9 +1,10 @@
-HEADPHONE CONTROL
+HEADPHONE DIAL
 AirPods-style switching for your Sony WH-1000XM5
 
+Former name: Headphone Control (Turkish: Kulaklık Kontrol)
 Developer: Rüzgar Kurt
 Website: https://kulaklikkontrol.github.io/
-Mac App Store (free, version 1.7): https://apps.apple.com/app/id6833635897?mt=12
+Mac App Store (free, version 1.8): https://apps.apple.com/app/id6833635897?mt=12
 Experimental beta: https://testflight.apple.com/join/e7S1TqA1
 Full demo: https://youtu.be/uqtUES3l6HQ
 15-second switching demo: https://kulaklikkontrol.github.io/assets/before-after.mp4
@@ -15,7 +16,7 @@ Price: Free on the Mac App Store and in TestFlight
 Source: Closed source
 
 SHORT DESCRIPTION
-Headphone Control brings your already paired WH-1000XM5 back to the Mac from the menu bar. You can also opt in to automatic switching when Mac audio starts. Noise canceling, ambient sound and EQ are in the same menu.
+Headphone Dial brings your already paired WH-1000XM5 back to the Mac from the menu bar. You can also opt in to automatic switching when Mac audio starts. Noise canceling, ambient sound and EQ are in the same menu.
 
 DETAILS
 Change everyday headphone settings without reaching for a phone. The app also includes profiles, automatic rules during calls or while a selected app is open, widgets, Shortcuts actions and keyboard shortcuts. It sends settings directly over Bluetooth, requires no account and collects no analytics.

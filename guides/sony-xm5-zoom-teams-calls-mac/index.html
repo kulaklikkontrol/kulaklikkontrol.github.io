@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sony WH-1000XM5 on Zoom, Teams &amp; Meet (Mac): Fix Muffled Audio &amp; Mic | Headphone Control</title>
+  <title>Sony WH-1000XM5 on Zoom, Teams &amp; Meet (Mac): Fix Muffled Audio &amp; Mic | Headphone Dial</title>
   <meta name="description" content="Why Sony WH-1000XM5 sound muffled in Zoom, Teams and Google Meet on Mac, and how to fix it: input device choice, HFP vs A2DP, multipoint call pickup and an automatic noise-mode rule for calls.">
   <link rel="canonical" href="https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/">
   <link rel="alternate" hreflang="en" href="https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/">
@@ -16,20 +16,20 @@
   <meta property="og:image" content="https://kulaklikkontrol.github.io/assets/xm5-calls-guide-card.png">
   <meta property="og:image:width" content="2400">
   <meta property="og:image:height" content="1260">
-  <meta property="og:image:alt" content="Guide card: Sony WH-1000XM5 on Zoom and Teams calls on Mac, with a real Headphone Control screenshot.">
+  <meta property="og:image:alt" content="Guide card: Sony WH-1000XM5 on Zoom and Teams calls on Mac, with a real Headphone Dial screenshot.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sony WH-1000XM5 on Zoom, Teams &amp; Meet (Mac): Fix Muffled Audio &amp; Mic">
   <meta name="twitter:description" content="Fix muffled sound, weak mic and phone/Mac multipoint conflicts when taking calls on a Mac with Sony WH-1000XM5.">
   <meta name="twitter:image" content="https://kulaklikkontrol.github.io/assets/xm5-calls-guide-card.png">
-  <meta name="twitter:image:alt" content="Guide card: Sony WH-1000XM5 on Zoom and Teams calls on Mac, with a real Headphone Control screenshot.">
+  <meta name="twitter:image:alt" content="Guide card: Sony WH-1000XM5 on Zoom and Teams calls on Mac, with a real Headphone Dial screenshot.">
   <link rel="icon" href="../../icon.png">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Sony WH-1000XM5 on Zoom, Teams and Google Meet (Mac): fixing muffled audio, weak mic and multipoint conflicts", "description": "Practical macOS troubleshooting for Sony WH-1000XM5 on video calls: Bluetooth call profile quality drop, choosing the right input device, multipoint pickup between phone and Mac, and switching noise mode automatically during calls.", "inLanguage": "en", "datePublished": "2026-11-16", "dateModified": "2026-12-23", "url": "https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/", "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/", "image": "https://kulaklikkontrol.github.io/assets/xm5-calls-guide-card.png", "publisher": {"@type": "Organization", "name": "Headphone Control", "url": "https://kulaklikkontrol.github.io/"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my Sony WH-1000XM5 sound muffled in Zoom or Teams on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "As soon as an app opens the headphone microphone, macOS moves Bluetooth from the high-quality stereo profile (A2DP) to the hands-free call profile (HFP), which is lower bandwidth. Everything you hear sounds thinner until the microphone is released. Selecting the Mac's built-in microphone as input keeps the headphones on stereo playback."}}, {"@type": "Question", "name": "Why does music stay muffled after I leave a call?", "acceptedAnswer": {"@type": "Answer", "text": "Some call apps keep the microphone open for a while or stay in the background. Quit the app completely, then reselect the headphones as output in Control Center → Sound or System Settings → Sound. Toggling the headphones' Bluetooth connection in System Settings also resets the profile."}}, {"@type": "Question", "name": "Can Headphone Control change noise canceling automatically when I join a call?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the tested WH-1000XM5 setup you can add an automatic rule that changes the noise mode or EQ while the Mac's microphone is in use, and the previous settings are restored when the rule ends. Headphone Control reads the system mic-in-use state without accessing the microphone itself."}}, {"@type": "Question", "name": "Does this guide apply to other Sony models?", "acceptedAnswer": {"@type": "Answer", "text": "The Bluetooth call-profile behavior is a macOS trait that applies to most Bluetooth headsets, but Headphone Control has only been verified on real hardware with the WH-1000XM5. Other Sony models are implemented from the protocol and still need hardware reports."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Sony WH-1000XM5 on Zoom, Teams and Google Meet (Mac): fixing muffled audio, weak mic and multipoint conflicts", "description": "Practical macOS troubleshooting for Sony WH-1000XM5 on video calls: Bluetooth call profile quality drop, choosing the right input device, multipoint pickup between phone and Mac, and switching noise mode automatically during calls.", "inLanguage": "en", "datePublished": "2026-11-16", "dateModified": "2026-12-23", "url": "https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/", "mainEntityOfPage": "https://kulaklikkontrol.github.io/guides/sony-xm5-zoom-teams-calls-mac/", "image": "https://kulaklikkontrol.github.io/assets/xm5-calls-guide-card.png", "publisher": {"@type": "Organization", "name": "Headphone Dial", "url": "https://kulaklikkontrol.github.io/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my Sony WH-1000XM5 sound muffled in Zoom or Teams on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "As soon as an app opens the headphone microphone, macOS moves Bluetooth from the high-quality stereo profile (A2DP) to the hands-free call profile (HFP), which is lower bandwidth. Everything you hear sounds thinner until the microphone is released. Selecting the Mac's built-in microphone as input keeps the headphones on stereo playback."}}, {"@type": "Question", "name": "Why does music stay muffled after I leave a call?", "acceptedAnswer": {"@type": "Answer", "text": "Some call apps keep the microphone open for a while or stay in the background. Quit the app completely, then reselect the headphones as output in Control Center → Sound or System Settings → Sound. Toggling the headphones' Bluetooth connection in System Settings also resets the profile."}}, {"@type": "Question", "name": "Can Headphone Dial change noise canceling automatically when I join a call?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the tested WH-1000XM5 setup you can add an automatic rule that changes the noise mode or EQ while the Mac's microphone is in use, and the previous settings are restored when the rule ends. Headphone Dial reads the system mic-in-use state without accessing the microphone itself."}}, {"@type": "Question", "name": "Does this guide apply to other Sony models?", "acceptedAnswer": {"@type": "Answer", "text": "The Bluetooth call-profile behavior is a macOS trait that applies to most Bluetooth headsets, but Headphone Dial has only been verified on real hardware with the WH-1000XM5. Other Sony models are implemented from the protocol and still need hardware reports."}}]}</script>
 <link rel="stylesheet" href="/style.css?v=t510"><link rel="stylesheet" href="/guides/sony-wh-1000xm5-mac/guide.css?v=t510"><link rel="stylesheet" href="/guides/editorial.css?v=t510"><link rel="stylesheet" href="/assets/unslop-guide.css?v=1">
 </head>
 <body class="xm5-guide seo-page">
 <a class="skip-link" href="#guide">Skip to guide</a>
-  <header class="top home-top"><div class="wrap"><img src="/icon.png" alt="" width="28" height="28"><a class="guide-brand" href="/?lang=en">Headphone Control</a><nav aria-label="Main navigation"><a href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-nav"><strong>Get the app</strong></a><a href="/guides/">Guides</a><a href="/en/brands/">Brands</a><span class="lang"><a href="/tr/guides/sony-xm5-zoom-teams-calls-mac/" lang="tr" hreflang="tr">TR</a><a href="/guides/sony-xm5-zoom-teams-calls-mac/" lang="en" hreflang="en" class="on" aria-current="page">EN</a></span></nav></div></header>
+  <header class="top home-top"><div class="wrap"><img src="/icon.png" alt="" width="28" height="28"><a class="guide-brand" href="/?lang=en">Headphone Dial</a><nav aria-label="Main navigation"><a href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-nav"><strong>Get the app</strong></a><a href="/guides/">Guides</a><a href="/en/brands/">Brands</a><span class="lang"><a href="/tr/guides/sony-xm5-zoom-teams-calls-mac/" lang="tr" hreflang="tr">TR</a><a href="/guides/sony-xm5-zoom-teams-calls-mac/" lang="en" hreflang="en" class="on" aria-current="page">EN</a></span></nav></div></header>
 
   <main class="wrap" id="guide">
 <article>
@@ -37,13 +37,13 @@
 <div class="intro-title"><h1>Sony WH-1000XM5 on Zoom, Teams &amp; Meet (Mac)</h1></div>
 <div class="intro-side"><p class="lede">Muffled sound after a call, a thin microphone, or audio that stays on your phone: why it happens on macOS and the fastest fixes.</p>
 <div class="cta-pair"><a class="btn btn-xl" href="https://apps.apple.com/app/id6833635897?mt=12" data-cta="mas-hero">Get it free on the Mac App Store</a><a class="btn btn-xl secondary" href="#fixes">Jump to the fixes</a></div>
-<p class="cta-note">1.7 is live · macOS 14+ · <a href="/releases.html?lang=en#v1-7">Release notes</a></p>
+<p class="cta-note">1.8 is live · macOS 14+ · <a href="/releases.html?lang=en#v1-8">Release notes</a></p>
 
-<details id="beta" class="beta-details"><summary>Testing an experimental model? Join TestFlight</summary><span id="join"></span><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><ol class="steps3"><li><b>Get TestFlight</b>Install Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> app on your Mac.</li><li><b>Accept</b>Open the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> and click <b>Accept</b>.</li><li><b>Click Install</b>Open TestFlight on your Mac and click <b>Install</b> next to Headphone Control. Accepting alone does not install the app.</li></ol><p>Apple’s invitation page may say macOS 13; the app needs macOS 14 or later.</p><p>The WH-1000XM5 is the only model tested on real hardware. All others are experimental: <a href="/?lang=en#models">model list</a>.</p></details></div>
+<details id="beta" class="beta-details"><summary>Testing an experimental model? Join TestFlight</summary><span id="join"></span><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><ol class="steps3"><li><b>Get TestFlight</b>Install Apple’s free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> app on your Mac.</li><li><b>Accept</b>Open the <a href="https://testflight.apple.com/join/e7S1TqA1">join link</a> and click <b>Accept</b>.</li><li><b>Click Install</b>Open TestFlight on your Mac and click <b>Install</b> next to Headphone Dial. Accepting alone does not install the app.</li></ol><p>Apple’s invitation page may say macOS 13; the app needs macOS 14 or later.</p><p>The WH-1000XM5 is the only model tested on real hardware. All others are experimental: <a href="/?lang=en#models">model list</a>.</p></details></div>
 </header>
 
       <aside class="guide-scope" aria-label="Testing status and requirements">
-        <p><strong>Honest testing status (macOS 14+ · Free · Closed source):</strong> Headphone Control has been verified on real hardware with the <strong>Sony WH-1000XM5</strong> only. The macOS call-profile behavior described below is a Bluetooth trait, not something the app causes or can remove.</p>
+        <p><strong>Honest testing status (macOS 14+ · Free · Closed source):</strong> Headphone Dial has been verified on real hardware with the <strong>Sony WH-1000XM5</strong> only. The macOS call-profile behavior described below is a Bluetooth trait, not something the app causes or can remove.</p>
       </aside>
 
       <nav class="guide-contents" aria-label="On this page">
@@ -70,7 +70,7 @@
           <li><strong>Reset the link if sound stays thin.</strong> In <strong>System Settings → Bluetooth</strong> disconnect and reconnect the headphones. This forces a fresh profile negotiation.</li>
           <li><strong>Check the output device.</strong> In <strong>System Settings → Sound → Output</strong> make sure the headphones, not a display or the Mac speakers, are selected after the call.</li>
         </ol>
-        <p class="small muted">None of these are specific to Headphone Control; they are macOS and Bluetooth behavior. The app only changes the headphone's own settings (noise mode, ambient level, EQ, multipoint).</p>
+        <p class="small muted">None of these are specific to Headphone Dial; they are macOS and Bluetooth behavior. The app only changes the headphone's own settings (noise mode, ambient level, EQ, multipoint).</p>
       </section>
 
       <section id="multipoint-calls">
@@ -79,7 +79,7 @@
         <div class="symptoms">
           <details open>
             <summary>A video call opens on the Mac but I hear nothing in the headphones</summary>
-            <p>Pause or end any audio on the phone first; an app that still holds the stream keeps focus. Then reselect the headphones in <strong>Control Center → Sound</strong>. In Headphone Control, the multipoint list shows which device currently holds the connection, and <strong>Play on Mac</strong> pulls playback to the Mac with one click.</p>
+            <p>Pause or end any audio on the phone first; an app that still holds the stream keeps focus. Then reselect the headphones in <strong>Control Center → Sound</strong>. In Headphone Dial, the multipoint list shows which device currently holds the connection, and <strong>Play on Mac</strong> pulls playback to the Mac with one click.</p>
           </details>
           <details>
             <summary>My phone rings during a Mac call</summary>
@@ -87,7 +87,7 @@
           </details>
           <details>
             <summary>Settings control does not respond during a call</summary>
-            <p>Only one app at a time should talk to the headset's control channel. Close Sony's headphone app on the phone, then use <strong>Scan again</strong> in Headphone Control.</p>
+            <p>Only one app at a time should talk to the headset's control channel. Close Sony's headphone app on the phone, then use <strong>Scan again</strong> in Headphone Dial.</p>
           </details>
         </div>
       </section>
@@ -96,13 +96,13 @@
         <h2>Switch noise mode automatically when a call starts</h2>
         <div class="control-layout">
           <div>
-            <p>On tested WH-1000XM5 hardware, Headphone Control can apply a <strong>Profile</strong> automatically while the Mac's microphone is in use, for example Ambient Sound on so you hear your own surroundings during a meeting, or Noise Canceling on for a focus call. It reads the macOS mic-in-use state without accessing the microphone, and restores your previous noise mode and EQ when the rule ends.</p>
+            <p>On tested WH-1000XM5 hardware, Headphone Dial can apply a <strong>Profile</strong> automatically while the Mac's microphone is in use, for example Ambient Sound on so you hear your own surroundings during a meeting, or Noise Canceling on for a focus call. It reads the macOS mic-in-use state without accessing the microphone, and restores your previous noise mode and EQ when the rule ends.</p>
             <p>Rules can also trigger when a chosen app is open or when the screen locks.</p>
             <p class="small muted">Only WH-1000XM5 screenshots are shown. Other Sony models await real-hardware confirmation.</p>
           </div>
           <figure class="panel-shot">
-            <a href="../../press/assets/screenshot-anc.png" aria-label="Open full-size WH-1000XM5 screenshot"><img src="../../press/assets/screenshot-anc.png" width="696" height="820" alt="Real WH-1000XM5 screenshot of Headphone Control showing Connected, battery level, Noise Canceling selected and EQ controls."></a>
-            <figcaption>Real WH-1000XM5 capture in Headphone Control.</figcaption>
+            <a href="../../press/assets/screenshot-anc.png" aria-label="Open full-size WH-1000XM5 screenshot"><img src="../../press/assets/screenshot-anc.png" width="696" height="820" alt="Real WH-1000XM5 screenshot of Headphone Dial showing Connected, battery level, Noise Canceling selected and EQ controls."></a>
+            <figcaption>Real WH-1000XM5 capture in Headphone Dial.</figcaption>
           </figure>
         </div>
       </section>
@@ -110,13 +110,13 @@
 <h2>Questions</h2>
 <div class="symptoms"><details><summary>Why does my Sony WH-1000XM5 sound muffled in Zoom or Teams on a Mac?</summary><p>As soon as an app opens the headphone microphone, macOS moves Bluetooth from the high-quality stereo profile (A2DP) to the hands-free call profile (HFP), which is lower bandwidth. Everything you hear sounds thinner until the microphone is released. Selecting the Mac's built-in microphone as input keeps the headphones on stereo playback.</p></details>
 <details><summary>Why does music stay muffled after I leave a call?</summary><p>Some call apps keep the microphone open for a while or stay in the background. Quit the app completely, then reselect the headphones as output in Control Center → Sound or System Settings → Sound. Toggling the headphones' Bluetooth connection in System Settings also resets the profile.</p></details>
-<details><summary>Can Headphone Control change noise canceling automatically when I join a call?</summary><p>Yes. In the tested WH-1000XM5 setup you can add an automatic rule that changes the noise mode or EQ while the Mac's microphone is in use, and the previous settings are restored when the rule ends. Headphone Control reads the system mic-in-use state without accessing the microphone itself.</p></details>
-<details><summary>Does this guide apply to other Sony models?</summary><p>The Bluetooth call-profile behavior is a macOS trait that applies to most Bluetooth headsets, but Headphone Control has only been verified on real hardware with the WH-1000XM5. Other Sony models are implemented from the protocol and still need hardware reports.</p></details></div></section>
+<details><summary>Can Headphone Dial change noise canceling automatically when I join a call?</summary><p>Yes. In the tested WH-1000XM5 setup you can add an automatic rule that changes the noise mode or EQ while the Mac's microphone is in use, and the previous settings are restored when the rule ends. Headphone Dial reads the system mic-in-use state without accessing the microphone itself.</p></details>
+<details><summary>Does this guide apply to other Sony models?</summary><p>The Bluetooth call-profile behavior is a macOS trait that applies to most Bluetooth headsets, but Headphone Dial has only been verified on real hardware with the WH-1000XM5. Other Sony models are implemented from the protocol and still need hardware reports.</p></details></div></section>
 <section class="guide-cta" id="download">
 <h2>Try it free on your Mac</h2>
-<p class="join-lede">Free · closed source · macOS 14+. Two ways: 1.7 on the Mac App Store, or the free TestFlight beta for experimental tests.</p>
+<p class="join-lede">Free · closed source · macOS 14+. Two ways: 1.8 on the Mac App Store, or the free TestFlight beta for experimental tests.</p>
 <div class="store-choice">
-<div class="store-opt"><a class="mas-badge" href="https://apps.apple.com/app/id6833635897" data-cta="mas"><img src="/assets/badges/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></a><p><b>Version 1.7 on the App Store</b></p><p>Sony ANC/EQ, 17 Sony models and experimental brand adapters (off by default).</p></div>
+<div class="store-opt"><a class="mas-badge" href="https://apps.apple.com/app/id6833635897" data-cta="mas"><img src="/assets/badges/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></a><p><b>Version 1.8 on the App Store</b></p><p>Sony ANC/EQ, 17 Sony models and experimental brand adapters (off by default).</p></div>
 <div class="store-opt"><a class="btn secondary" href="https://testflight.apple.com/join/e7S1TqA1">Join the free beta</a><p>Free beta on TestFlight. Install Apple’s TestFlight app, then click Accept and Install.</p></div>
 </div>
 <p class="small muted store-tested">Only the WH-1000XM5 has been tested on real hardware. Other models are experimental.</p>
@@ -138,8 +138,8 @@
   </main>
 
   <footer><div class="wrap">
-<p>Headphone Control is not affiliated with, endorsed or sponsored by Sony Group Corporation. Sony and WH-1000XM are Sony trademarks. Apple, the Apple logo, Mac and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
-<p><a href="/?lang=en">Headphone Control</a> · <a href="/guides/">Guides</a> · <a href="/en/brands/">Brands</a> · <a href="/en/verify/">Verification</a> · <a href="/privacy.html?lang=en">Privacy</a> · <a href="/press/?lang=en">Press kit</a></p>
+<p>Headphone Dial is not affiliated with, endorsed or sponsored by Sony Group Corporation. Sony and WH-1000XM are Sony trademarks. Apple, the Apple logo, Mac and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+<p><a href="/?lang=en">Headphone Dial</a> · <a href="/guides/">Guides</a> · <a href="/en/brands/">Brands</a> · <a href="/en/verify/">Verification</a> · <a href="/privacy.html?lang=en">Privacy</a> · <a href="/press/?lang=en">Press kit</a></p>
 </div></footer>
 <script src="/assets/join.js?v=t510" defer></script>
 <script src="/assets/beta-disclosure.js" defer></script>

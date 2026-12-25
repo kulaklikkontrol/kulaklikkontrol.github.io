@@ -1,4 +1,4 @@
-/* Headphone Control guides, brand pages, blog and verification dashboard.
+/* Headphone Dial guides, brand pages, blog and verification dashboard.
    Same system as the homepages (/assets/unslop-en.css): quiet macOS-native chrome, hairlines instead
    of boxes, one accent action per block, a status dot instead of tinted pills.
    Loads last in <head>, after /style.css, guide.css and editorial.css. The homepages do not use it. */
