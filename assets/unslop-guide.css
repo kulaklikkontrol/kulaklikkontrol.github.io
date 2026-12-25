@@ -330,6 +330,7 @@ footer .wrap > p:first-child { max-width: 48rem; margin-bottom: 16px; }
   .seo-page .panel-proof, .product-tour { margin-top: 56px; }
   .seo-page article > section.guide-cta, .guide-hub > .guide-cta, .guide-cta + section { margin-top: 64px; }
   .layer-cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .verify-table:lang(tr) td.n { white-space: normal; } /* Turkish text on one line pushes the last column out of view on small tablets */
   footer { margin-top: 64px; }
 }
 @media (max-width: 720px) {
